@@ -1,0 +1,323 @@
+{
+  "entries": [
+    {
+      "timestamp": "2026-01-28T22:16:44.731Z",
+      "message": "Help me debug this recursive function that's causing a stack overflow",
+      "classification": "unknown",
+      "isCorrect": true,
+      "correctType": "unknown"
+    },
+    {
+      "timestamp": "2026-01-28T22:16:53.825Z",
+      "message": "Write a poem about a robot",
+      "classification": "unknown",
+      "isCorrect": false,
+      "correctType": "creative"
+    },
+    {
+      "timestamp": "2026-01-28T22:16:55.596Z",
+      "message": "What's the capital of France?",
+      "classification": "unknown",
+      "isCorrect": true,
+      "correctType": "unknown"
+    },
+    {
+      "timestamp": "2026-01-28T22:17:01.719Z",
+      "message": "Help me debug this function",
+      "classification": "programming",
+      "isCorrect": true,
+      "correctType": "programming"
+    },
+    {
+      "timestamp": "2026-01-28T22:17:02.578Z",
+      "message": "Write a poem about nature",
+      "classification": "creative",
+      "isCorrect": true,
+      "correctType": "creative"
+    },
+    {
+      "timestamp": "2026-01-28T22:17:03.464Z",
+      "message": "What is the capital of France?",
+      "classification": "simple_qa",
+      "isCorrect": true,
+      "correctType": "simple_qa"
+    },
+    {
+      "timestamp": "2026-01-28T22:17:06.466Z",
+      "message": "Calculate the derivative of x^2 + 3x - 5",
+      "classification": "unknown",
+      "isCorrect": false,
+      "correctType": "math"
+    },
+    {
+      "timestamp": "2026-01-28T22:20:44.618Z",
+      "message": "Help me debug this function",
+      "classification": "programming",
+      "isCorrect": true,
+      "correctType": "programming"
+    },
+    {
+      "timestamp": "2026-01-28T22:20:45.129Z",
+      "message": "Write a poem about nature",
+      "classification": "creative",
+      "isCorrect": true,
+      "correctType": "creative"
+    },
+    {
+      "timestamp": "2026-01-28T22:20:45.629Z",
+      "message": "What is the capital of France?",
+      "classification": "simple_qa",
+      "isCorrect": true,
+      "correctType": "simple_qa"
+    },
+    {
+      "timestamp": "2026-01-28T22:43:04.882Z",
+      "message": "Help me debug this function",
+      "classification": "programming",
+      "isCorrect": true,
+      "confidence": "medium",
+      "correctType": "programming"
+    },
+    {
+      "timestamp": "2026-01-28T22:43:05.353Z",
+      "message": "Write a poem about nature",
+      "classification": "creative",
+      "isCorrect": true,
+      "confidence": "medium",
+      "correctType": "creative"
+    },
+    {
+      "timestamp": "2026-01-28T22:43:05.834Z",
+      "message": "What is the capital of France?",
+      "classification": "simple_qa",
+      "isCorrect": true,
+      "confidence": "medium",
+      "correctType": "simple_qa"
+    },
+    {
+      "timestamp": "2026-01-28T22:44:56.059Z",
+      "message": "Help me debug this function",
+      "classification": "programming",
+      "isCorrect": true,
+      "confidence": "medium",
+      "correctType": "programming"
+    },
+    {
+      "timestamp": "2026-01-28T22:44:56.541Z",
+      "message": "Write a poem about nature",
+      "classification": "creative",
+      "isCorrect": true,
+      "confidence": "medium",
+      "correctType": "creative"
+    },
+    {
+      "timestamp": "2026-01-28T22:44:57.018Z",
+      "message": "What is the capital of France?",
+      "classification": "simple_qa",
+      "isCorrect": true,
+      "confidence": "medium",
+      "correctType": "simple_qa"
+    },
+    {
+      "timestamp": "2026-01-28T23:11:44.355Z",
+      "message": "Help me debug this function",
+      "classification": "programming",
+      "isCorrect": true,
+      "confidence": "medium",
+      "correctType": "programming"
+    },
+    {
+      "timestamp": "2026-01-28T23:11:44.853Z",
+      "message": "Write a poem about nature",
+      "classification": "creative",
+      "isCorrect": true,
+      "confidence": "medium",
+      "correctType": "creative"
+    },
+    {
+      "timestamp": "2026-01-28T23:11:45.359Z",
+      "message": "What is the capital of France?",
+      "classification": "simple_qa",
+      "isCorrect": true,
+      "confidence": "medium",
+      "correctType": "simple_qa"
+    }
+  ],
+  "corrections": {
+    "unknown": {
+      "creative": 1,
+      "math": 1
+    }
+  },
+  "stats": {
+    "correct": 17,
+    "incorrect": 2,
+    "learned": 0,
+    "lastUpdated": "2026-01-28T23:11:45.359Z"
+  },
+  "keywordStats": {
+    "help": {
+      "unknown": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      },
+      "programming": {
+        "positive": 5,
+        "negative": 0,
+        "score": 5,
+        "weight": 2
+      }
+    },
+    "debug": {
+      "unknown": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      },
+      "programming": {
+        "positive": 5,
+        "negative": 0,
+        "score": 5,
+        "weight": 2
+      }
+    },
+    "recursive": {
+      "unknown": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      }
+    },
+    "function": {
+      "unknown": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      },
+      "programming": {
+        "positive": 5,
+        "negative": 0,
+        "score": 5,
+        "weight": 2
+      }
+    },
+    "causing": {
+      "unknown": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      }
+    },
+    "stack": {
+      "unknown": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      }
+    },
+    "overflow": {
+      "unknown": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      }
+    },
+    "write": {
+      "unknown": {
+        "positive": 0,
+        "negative": 1,
+        "score": -1
+      },
+      "creative": {
+        "positive": 6,
+        "negative": 0,
+        "score": 6,
+        "weight": 2
+      }
+    },
+    "poem": {
+      "unknown": {
+        "positive": 0,
+        "negative": 1,
+        "score": -1
+      },
+      "creative": {
+        "positive": 6,
+        "negative": 0,
+        "score": 6,
+        "weight": 2
+      }
+    },
+    "robot": {
+      "unknown": {
+        "positive": 0,
+        "negative": 1,
+        "score": -1
+      },
+      "creative": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      }
+    },
+    "capital": {
+      "unknown": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      },
+      "simple_qa": {
+        "positive": 5,
+        "negative": 0,
+        "score": 5,
+        "weight": 2
+      }
+    },
+    "france": {
+      "unknown": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      },
+      "simple_qa": {
+        "positive": 5,
+        "negative": 0,
+        "score": 5,
+        "weight": 2
+      }
+    },
+    "nature": {
+      "creative": {
+        "positive": 5,
+        "negative": 0,
+        "score": 5,
+        "weight": 2
+      }
+    },
+    "calculate": {
+      "unknown": {
+        "positive": 0,
+        "negative": 1,
+        "score": -1
+      },
+      "math": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      }
+    },
+    "derivative": {
+      "unknown": {
+        "positive": 0,
+        "negative": 1,
+        "score": -1
+      },
+      "math": {
+        "positive": 1,
+        "negative": 0,
+        "score": 1
+      }
+    }
+  }
+}

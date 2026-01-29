@@ -1,0 +1,197 @@
+#!/bin/bash
+# AMSS Learning System CLI
+
+AMSS_DIR="/home/ubuntu/clawd/amss"
+FEEDBACK_COLLECTOR="$AMSS_DIR/feedback-collector.js"
+TASK_RULES="$AMSS_DIR/task-rules.json"
+
+# Check if natural module is installed, install if needed
+if ! npm list -g natural > /dev/null 2>&1; then
+    echo "📦 Installing required natural language processing package..."
+    npm install -g natural
+fi
+
+# Make sure the feedback collector is executable
+chmod +x "$FEEDBACK_COLLECTOR"
+
+case "$1" in
+    feedback)
+        if [ -z "$2" ] || [ -z "$3" ]; then
+            echo "Usage: amss-learn feedback <correct|incorrect> \"message\" [correct-type]"
+            exit 1
+        fi
+        
+        feedback_type="$2"
+        message="$3"
+        
+        # First, analyze the message using the model switcher
+        classification_result=$(node "$AMSS_DIR/model-switcher.js" process "$message" 2>/dev/null)
+        
+        # Extract the task type from the result
+        task_type=$(echo "$classification_result" | grep -oE "task\":\"[^\"]*" | cut -d':' -f2 | tr -d '"')
+        
+        if [ -z "$task_type" ]; then
+            task_type="unknown"
+        fi
+        
+        # If the feedback is incorrect, get the correct type
+        correct_type=""
+        if [ "$feedback_type" = "incorrect" ]; then
+            if [ -n "$4" ]; then
+                correct_type="$4"
+            else
+                # List available task types
+                echo "Available task types:"
+                jq -r 'keys[]' "$TASK_RULES"
+                
+                echo ""
+                read -p "Enter the correct task type: " correct_type
+            fi
+        fi
+        
+        # Record the feedback
+        if [ "$feedback_type" = "correct" ]; then
+            node "$FEEDBACK_COLLECTOR" record "$message" "$task_type" correct
+            echo "✅ Recorded positive feedback for message classified as '$task_type'"
+        else
+            node "$FEEDBACK_COLLECTOR" record "$message" "$task_type" incorrect "$correct_type"
+            echo "🔄 Recorded correction: '$task_type' → '$correct_type'"
+        fi
+        ;;
+        
+    analyze)
+        echo "🔍 Analyzing collected feedback..."
+        node "$FEEDBACK_COLLECTOR" analyze | jq .
+        ;;
+        
+    apply)
+        echo "🔄 Applying learned keywords to task rules..."
+        threshold=${2:-2}
+        max_keywords=${3:-3}
+        
+        result=$(node "$FEEDBACK_COLLECTOR" apply "$threshold" "$max_keywords")
+        updates=$(echo "$result" | jq -r '.updates')
+        
+        if [ "$updates" -gt 0 ]; then
+            echo "✅ Added $updates new keywords to task rules"
+            echo ""
+            echo "Changes made to task rules:"
+            git diff "$TASK_RULES" || diff -u "$TASK_RULES"{.bak,} 2>/dev/null || echo "Unable to show diff"
+        else
+            echo "ℹ️ No new keywords to add at threshold $threshold"
+        fi
+        ;;
+        
+    clean)
+        echo "🧹 Removing negative keywords from task rules..."
+        threshold=${2:--2}
+        
+        result=$(node "$FEEDBACK_COLLECTOR" clean "$threshold")
+        removed=$(echo "$result" | jq -r '.removed')
+        
+        if [ "$removed" -gt 0 ]; then
+            echo "✅ Removed $removed negative keywords from task rules"
+            echo ""
+            echo "Changes made to task rules:"
+            git diff "$TASK_RULES" || diff -u "$TASK_RULES"{.bak,} 2>/dev/null || echo "Unable to show diff"
+        else
+            echo "ℹ️ No negative keywords to remove at threshold $threshold"
+        fi
+        ;;
+        
+    report)
+        echo "📊 AMSS Learning System Report"
+        echo "=============================="
+        echo ""
+        
+        report=$(node "$FEEDBACK_COLLECTOR" report)
+        
+        # Extract and format statistics
+        accuracy=$(echo "$report" | jq -r '.stats.accuracy')
+        total=$(echo "$report" | jq -r '.stats.totalFeedback')
+        correct=$(echo "$report" | jq -r '.stats.correct')
+        incorrect=$(echo "$report" | jq -r '.stats.incorrect')
+        learned=$(echo "$report" | jq -r '.stats.learned')
+        
+        echo "Classification Accuracy: $accuracy ($correct correct, $incorrect incorrect out of $total)"
+        echo "Keywords Learned: $learned"
+        echo ""
+        
+        echo "Top Misclassifications:"
+        echo "$report" | jq -r '.misclassifications[] | "  • " + .from + " → " + .to + " (" + (.count | tostring) + " times)"' 2>/dev/null
+        
+        echo ""
+        echo "Suggested New Keywords (score ≥ 2):"
+        echo "$report" | jq -r 'if (.potentialKeywords | length) > 0 then .potentialKeywords | to_entries[] | "  • " + .key + ": " + (.value | map(.keyword) | join(", ")) else "  None at current threshold" end' 2>/dev/null
+        
+        echo ""
+        echo "Last Updated: $(echo "$report" | jq -r '.stats.lastUpdated')"
+        ;;
+        
+    auto)
+        # Automated learning cycle
+        echo "🤖 Running automated learning cycle..."
+        
+        # Generate report
+        "$0" report
+        
+        # Apply new keywords
+        echo ""
+        echo "Applying learned keywords..."
+        "$0" apply
+        
+        # Clean negative keywords
+        echo ""
+        echo "Cleaning negative keywords..."
+        "$0" clean
+        ;;
+        
+    passive)
+        # Start passive learning mode (monitor for feedback patterns)
+        echo "👀 Starting passive feedback detection..."
+        echo "This feature is not yet implemented"
+        # TODO: Implement passive monitoring
+        ;;
+        
+    reactions)
+        # Show reaction feedback guide
+        cat "$AMSS_DIR/REACTIONS.md"
+        
+        # Send a guide to the current session
+        if [ "$2" = "show" ]; then
+            node "$AMSS_DIR/reaction-handler.js" guide | clawdbot sessions send --label main --message "$(cat)"
+            echo "✅ Reaction guide sent to current session"
+        fi
+        ;;
+        
+    *)
+        echo "AMSS Learning System"
+        echo ""
+        echo "Usage: amss-learn <command> [options]"
+        echo ""
+        echo "Commands:"
+        echo "  feedback <correct|incorrect> \"message\" [correct-type]"
+        echo "      Record feedback for a message classification"
+        echo ""
+        echo "  analyze"
+        echo "      Analyze collected feedback and suggest improvements"
+        echo ""
+        echo "  apply [threshold=2] [max-keywords=3]"
+        echo "      Apply learned keywords to task rules"
+        echo ""
+        echo "  clean [threshold=-2]"
+        echo "      Remove negative keywords from task rules"
+        echo ""
+        echo "  report"
+        echo "      Generate a report on learning progress and suggestions"
+        echo ""
+        echo "  auto"
+        echo "      Run a full automated learning cycle (analyze, apply, clean)"
+        echo ""
+        echo "  passive"
+        echo "      Start passive feedback detection (experimental)"
+        echo ""
+        echo "  reactions [show]"
+        echo "      Display reaction feedback guide (add 'show' to send to current session)"
+        ;;
+esac

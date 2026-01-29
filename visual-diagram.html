@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMSS Architecture Visualization</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .diagram {
+            margin: 40px 0;
+        }
+        svg {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AMSS Architecture Visualization</h1>
+        
+        <div class="diagram">
+            <h2>System Flow</h2>
+            <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                <!-- Background -->
+                <rect width="800" height="600" fill="#fafafa" stroke="#e0e0e0"/>
+                
+                <!-- User Input -->
+                <rect x="300" y="20" width="200" height="60" fill="#4CAF50" rx="5"/>
+                <text x="400" y="45" text-anchor="middle" fill="white" font-size="14" font-weight="bold">User Message</text>
+                <text x="400" y="65" text-anchor="middle" fill="white" font-size="12">"Debug this code"</text>
+                
+                <!-- Arrow -->
+                <path d="M 400 80 L 400 110" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <!-- AMSS Monitor -->
+                <rect x="300" y="110" width="200" height="60" fill="#2196F3" rx="5"/>
+                <text x="400" y="135" text-anchor="middle" fill="white" font-size="14" font-weight="bold">AMSS Monitor</text>
+                <text x="400" y="155" text-anchor="middle" fill="white" font-size="12">Watches transcripts</text>
+                
+                <!-- Task Rules -->
+                <rect x="550" y="110" width="180" height="60" fill="#FF9800" rx="5"/>
+                <text x="640" y="135" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Task Rules</text>
+                <text x="640" y="155" text-anchor="middle" fill="white" font-size="12">Classification DB</text>
+                
+                <!-- Connection to rules -->
+                <path d="M 500 140 L 550 140" stroke="#333" stroke-width="2" stroke-dasharray="5,5"/>
+                
+                <!-- Arrow -->
+                <path d="M 400 170 L 400 200" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <!-- Classification -->
+                <rect x="300" y="200" width="200" height="60" fill="#9C27B0" rx="5"/>
+                <text x="400" y="225" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Classification</text>
+                <text x="400" y="245" text-anchor="middle" fill="white" font-size="12">Type: Programming</text>
+                
+                <!-- Arrow -->
+                <path d="M 400 260 L 400 290" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <!-- Decision -->
+                <rect x="280" y="290" width="240" height="80" fill="#F44336" rx="5"/>
+                <text x="400" y="315" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Decision</text>
+                <text x="400" y="335" text-anchor="middle" fill="white" font-size="12">Model: OPUS</text>
+                <text x="400" y="355" text-anchor="middle" fill="white" font-size="12">Reasoning: ON</text>
+                
+                <!-- Split arrows -->
+                <path d="M 320 370 L 250 400" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                <path d="M 480 370 L 550 400" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <!-- Update Config -->
+                <rect x="100" y="400" width="180" height="60" fill="#607D8B" rx="5"/>
+                <text x="190" y="425" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Update Config</text>
+                <text x="190" y="445" text-anchor="middle" fill="white" font-size="12">Apply changes</text>
+                
+                <!-- Notification -->
+                <rect x="520" y="400" width="180" height="60" fill="#795548" rx="5"/>
+                <text x="610" y="425" text-anchor="middle" fill="white" font-size="14" font-weight="bold">User Notification</text>
+                <text x="610" y="445" text-anchor="middle" fill="white" font-size="12">"Switched to Opus"</text>
+                
+                <!-- Execute -->
+                <rect x="300" y="500" width="200" height="60" fill="#4CAF50" rx="5"/>
+                <text x="400" y="525" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Execute Task</text>
+                <text x="400" y="545" text-anchor="middle" fill="white" font-size="12">With selected model</text>
+                
+                <!-- Converge arrows -->
+                <path d="M 190 460 L 350 500" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                <path d="M 610 460 L 450 500" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                
+                <!-- Arrow marker -->
+                <defs>
+                    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+                        <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+                    </marker>
+                </defs>
+            </svg>
+        </div>
+        
+        <div class="diagram">
+            <h2>Cost Optimization Comparison</h2>
+            <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+                <!-- Traditional approach -->
+                <text x="400" y="30" text-anchor="middle" font-size="18" font-weight="bold">Traditional vs AMSS Approach</text>
+                
+                <!-- Traditional -->
+                <rect x="50" y="70" width="300" height="120" fill="#ffebee" stroke="#f44336" stroke-width="2" rx="5"/>
+                <text x="200" y="95" text-anchor="middle" font-size="16" font-weight="bold">Traditional</text>
+                <text x="200" y="120" text-anchor="middle" font-size="14">All tasks → OPUS</text>
+                <text x="200" y="145" text-anchor="middle" font-size="14">Cost: $$$$$</text>
+                <text x="200" y="170" text-anchor="middle" font-size="14" fill="#f44336">100% of max cost</text>
+                
+                <!-- AMSS -->
+                <rect x="450" y="70" width="300" height="120" fill="#e8f5e9" stroke="#4caf50" stroke-width="2" rx="5"/>
+                <text x="600" y="95" text-anchor="middle" font-size="16" font-weight="bold">AMSS</text>
+                <text x="600" y="120" text-anchor="middle" font-size="14">Smart routing</text>
+                <text x="600" y="145" text-anchor="middle" font-size="14">Cost: $$</text>
+                <text x="600" y="170" text-anchor="middle" font-size="14" fill="#4caf50">20-40% of max cost</text>
+                
+                <!-- Cost bars -->
+                <rect x="50" y="220" width="300" height="30" fill="#f44336"/>
+                <text x="200" y="240" text-anchor="middle" fill="white" font-size="14">Traditional Cost</text>
+                
+                <rect x="450" y="220" width="120" height="30" fill="#4caf50"/>
+                <text x="510" y="240" text-anchor="middle" fill="white" font-size="14">AMSS Cost</text>
+                
+                <!-- Savings -->
+                <rect x="450" y="270" width="300" height="60" fill="#fff3e0" stroke="#ff9800" stroke-width="2" rx="5"/>
+                <text x="600" y="295" text-anchor="middle" font-size="16" font-weight="bold" fill="#ff9800">60-80% Savings</text>
+                <text x="600" y="315" text-anchor="middle" font-size="14">Same quality, lower cost</text>
+            </svg>
+        </div>
+        
+        <div class="diagram">
+            <h2>Model Selection Matrix</h2>
+            <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+                <!-- Header -->
+                <rect x="50" y="50" width="700" height="40" fill="#333"/>
+                <text x="200" y="75" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Task Type</text>
+                <text x="400" y="75" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Model</text>
+                <text x="550" y="75" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Reasoning</text>
+                <text x="680" y="75" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Cost Index</text>
+                
+                <!-- Programming row -->
+                <rect x="50" y="90" width="700" height="40" fill="#ffebee"/>
+                <text x="200" y="115" text-anchor="middle" font-size="14">Programming</text>
+                <text x="400" y="115" text-anchor="middle" font-size="14" font-weight="bold">OPUS</text>
+                <text x="550" y="115" text-anchor="middle" font-size="14">ON</text>
+                <text x="680" y="115" text-anchor="middle" font-size="14" fill="#f44336">100</text>
+                
+                <!-- Architecture row -->
+                <rect x="50" y="130" width="700" height="40" fill="#ffebee"/>
+                <text x="200" y="155" text-anchor="middle" font-size="14">Architecture</text>
+                <text x="400" y="155" text-anchor="middle" font-size="14" font-weight="bold">OPUS</text>
+                <text x="550" y="155" text-anchor="middle" font-size="14">ON</text>
+                <text x="680" y="155" text-anchor="middle" font-size="14" fill="#f44336">100</text>
+                
+                <!-- Writing row -->
+                <rect x="50" y="170" width="700" height="40" fill="#fff8e1"/>
+                <text x="200" y="195" text-anchor="middle" font-size="14">Writing</text>
+                <text x="400" y="195" text-anchor="middle" font-size="14" font-weight="bold">SONNET</text>
+                <text x="550" y="195" text-anchor="middle" font-size="14">OFF</text>
+                <text x="680" y="195" text-anchor="middle" font-size="14" fill="#ff9800">25</text>
+                
+                <!-- Research row -->
+                <rect x="50" y="210" width="700" height="40" fill="#fff8e1"/>
+                <text x="200" y="235" text-anchor="middle" font-size="14">Research</text>
+                <text x="400" y="235" text-anchor="middle" font-size="14" font-weight="bold">SONNET</text>
+                <text x="550" y="235" text-anchor="middle" font-size="14">ON</text>
+                <text x="680" y="235" text-anchor="middle" font-size="14" fill="#ff9800">35</text>
+                
+                <!-- Q&A row -->
+                <rect x="50" y="250" width="700" height="40" fill="#e8f5e9"/>
+                <text x="200" y="275" text-anchor="middle" font-size="14">Q&amp;A</text>
+                <text x="400" y="275" text-anchor="middle" font-size="14" font-weight="bold">HAIKU</text>
+                <text x="550" y="275" text-anchor="middle" font-size="14">OFF</text>
+                <text x="680" y="275" text-anchor="middle" font-size="14" fill="#4caf50">8</text>
+                
+                <!-- Translation row -->
+                <rect x="50" y="290" width="700" height="40" fill="#e8f5e9"/>
+                <text x="200" y="315" text-anchor="middle" font-size="14">Translation</text>
+                <text x="400" y="315" text-anchor="middle" font-size="14" font-weight="bold">HAIKU</text>
+                <text x="550" y="315" text-anchor="middle" font-size="14">OFF</text>
+                <text x="680" y="315" text-anchor="middle" font-size="14" fill="#4caf50">8</text>
+                
+                <!-- Legend -->
+                <rect x="50" y="360" width="700" height="100" fill="#f5f5f5" stroke="#ddd" rx="5"/>
+                <text x="400" y="385" text-anchor="middle" font-size="16" font-weight="bold">Cost Index Legend</text>
+                <circle cx="200" cy="420" r="10" fill="#4caf50"/>
+                <text x="220" y="425" font-size="14">8 = Haiku (baseline)</text>
+                <circle cx="400" cy="420" r="10" fill="#ff9800"/>
+                <text x="420" y="425" font-size="14">25-35 = Sonnet (~3-4x)</text>
+                <circle cx="600" cy="420" r="10" fill="#f44336"/>
+                <text x="620" y="425" font-size="14">100 = Opus (~13x)</text>
+            </svg>
+        </div>
+    </div>
+</body>
+</html>

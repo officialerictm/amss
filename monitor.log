@@ -1,0 +1,2218 @@
+[2026-01-29T16:05:10.312Z] AMSS Monitor starting...
+[2026-01-29T16:05:10.317Z] Reaction handler initialized
+[2026-01-29T16:05:10.317Z] Error finding current session: ENOENT: no such file or directory, scandir '/root/.clawdbot/agents/main/sessions'
+[2026-01-29T16:05:10.318Z] No active session found
+[2026-01-29T16:05:10.318Z] AMSS Monitor started successfully
+[2026-01-29T16:05:10.331Z] Error creating FIFO: Command failed: mkfifo /root/.clawdbot/amss-monitor.fifo
+mkfifo: cannot create fifo '/root/.clawdbot/amss-monitor.fifo': No such file or directory
+
+[2026-01-29T16:05:15.974Z] AMSS Monitor starting...
+[2026-01-29T16:05:15.980Z] Reaction handler initialized
+[2026-01-29T16:05:15.980Z] Error finding current session: ENOENT: no such file or directory, scandir '/root/.clawdbot/agents/main/sessions'
+[2026-01-29T16:05:15.980Z] No active session found
+[2026-01-29T16:05:15.980Z] AMSS Monitor started successfully
+[2026-01-29T16:05:15.988Z] Error creating FIFO: Command failed: mkfifo /root/.clawdbot/amss-monitor.fifo
+mkfifo: cannot create fifo '/root/.clawdbot/amss-monitor.fifo': No such file or directory
+
+[2026-01-29T16:05:21.713Z] AMSS Monitor starting...
+[2026-01-29T16:05:21.718Z] Reaction handler initialized
+[2026-01-29T16:05:21.719Z] Error finding current session: ENOENT: no such file or directory, scandir '/root/.clawdbot/agents/main/sessions'
+[2026-01-29T16:05:21.719Z] No active session found
+[2026-01-29T16:05:21.719Z] AMSS Monitor started successfully
+[2026-01-29T16:05:21.726Z] Error creating FIFO: Command failed: mkfifo /root/.clawdbot/amss-monitor.fifo
+mkfifo: cannot create fifo '/root/.clawdbot/amss-monitor.fifo': No such file or directory
+
+[2026-01-29T16:05:27.468Z] AMSS Monitor starting...
+[2026-01-29T16:05:27.474Z] Reaction handler initialized
+[2026-01-29T16:05:27.474Z] Error finding current session: ENOENT: no such file or directory, scandir '/root/.clawdbot/agents/main/sessions'
+[2026-01-29T16:05:27.474Z] No active session found
+[2026-01-29T16:05:27.474Z] AMSS Monitor started successfully
+[2026-01-29T16:05:27.480Z] Error creating FIFO: Command failed: mkfifo /root/.clawdbot/amss-monitor.fifo
+mkfifo: cannot create fifo '/root/.clawdbot/amss-monitor.fifo': No such file or directory
+
+[2026-01-29T16:05:33.188Z] AMSS Monitor starting...
+[2026-01-29T16:05:33.194Z] Reaction handler initialized
+[2026-01-29T16:05:33.194Z] Error finding current session: ENOENT: no such file or directory, scandir '/root/.clawdbot/agents/main/sessions'
+[2026-01-29T16:05:33.194Z] No active session found
+[2026-01-29T16:05:33.194Z] AMSS Monitor started successfully
+[2026-01-29T16:05:33.207Z] Error creating FIFO: Command failed: mkfifo /root/.clawdbot/amss-monitor.fifo
+mkfifo: cannot create fifo '/root/.clawdbot/amss-monitor.fifo': No such file or directory
+
+[2026-01-29T16:05:50.988Z] AMSS Monitor starting...
+[2026-01-29T16:05:50.999Z] Reaction handler initialized
+[2026-01-29T16:05:51.000Z] AMSS Monitor started successfully
+[2026-01-29T16:05:54.262Z] Processing user message: A new session was started via /new or /reset. Say hi briefly (1-2 sentences) and ask what the user w...
+[2026-01-29T16:05:54.263Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:05:54.263Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +30s 2026-01-29 16:03 UTC] Please r...
+[2026-01-29T16:05:54.263Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:09:28.104Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 16:09 UTC] I moved i...
+[2026-01-29T16:09:28.105Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:12:26.586Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:12 UTC] OK, now t...
+[2026-01-29T16:12:26.586Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:19:39.864Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:19 UTC] Looking a...
+[2026-01-29T16:19:39.875Z] No model change needed: Error switching reasoning: Command failed: clawdbot sessions send --label main --message "/reasoning on"
+/bin/sh: 1: clawdbot: not found
+
+[2026-01-29T16:21:13.252Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:21 UTC] Check you...
+[2026-01-29T16:21:13.252Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:22:49.580Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +45s 2026-01-29 16:22 UTC] Yes, let...
+[2026-01-29T16:22:49.580Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:23:54.266Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +25s 2026-01-29 16:23 UTC] What is ...
+[2026-01-29T16:23:54.266Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:25:27.622Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +39s 2026-01-29 16:25 UTC] What is ...
+[2026-01-29T16:25:27.627Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:26:34.883Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +20s 2026-01-29 16:26 UTC] Write a ...
+[2026-01-29T16:26:34.889Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:30:12.426Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 16:30 UTC] Yes, plea...
+[2026-01-29T16:30:12.428Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:30:25.001Z] AMSS Monitor stopping...
+[2026-01-29T16:30:38.613Z] AMSS Monitor starting...
+[2026-01-29T16:30:38.614Z] Reaction handler initialized
+[2026-01-29T16:30:38.615Z] AMSS Monitor started successfully
+[2026-01-29T16:30:41.126Z] Processing user message: A new session was started via /new or /reset. Say hi briefly (1-2 sentences) and ask what the user w...
+[2026-01-29T16:30:41.127Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:30:41.127Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +30s 2026-01-29 16:03 UTC] Please r...
+[2026-01-29T16:30:41.128Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:30:41.129Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 16:09 UTC] I moved i...
+[2026-01-29T16:30:41.129Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:30:41.130Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:12 UTC] OK, now t...
+[2026-01-29T16:30:41.130Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:30:41.130Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:19 UTC] Looking a...
+[2026-01-29T16:30:48.760Z] Model switched: Reasoning enabled
+[2026-01-29T16:30:48.765Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:21 UTC] Check you...
+[2026-01-29T16:30:48.765Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:30:48.765Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +45s 2026-01-29 16:22 UTC] Yes, let...
+[2026-01-29T16:30:48.766Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:30:48.766Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +25s 2026-01-29 16:23 UTC] What is ...
+[2026-01-29T16:30:48.767Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:30:48.767Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +39s 2026-01-29 16:25 UTC] What is ...
+[2026-01-29T16:30:54.163Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:30:54.163Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +20s 2026-01-29 16:26 UTC] Write a ...
+[2026-01-29T16:31:00.959Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:31:00.960Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 16:30 UTC] Yes, plea...
+[2026-01-29T16:31:00.961Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:32:01.230Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +46s 2026-01-29 16:32 UTC] Tell me ...
+[2026-01-29T16:32:01.231Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:34:46.239Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:34 UTC] Write a c...
+[2026-01-29T16:34:50.278Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:35:52.361Z] AMSS Monitor stopping...
+[2026-01-29T16:35:52.873Z] AMSS Monitor starting...
+[2026-01-29T16:35:52.879Z] Reaction handler initialized
+[2026-01-29T16:35:52.880Z] AMSS Monitor started successfully
+[2026-01-29T16:35:57.570Z] Processing user message: A new session was started via /new or /reset. Say hi briefly (1-2 sentences) and ask what the user w...
+[2026-01-29T16:35:57.571Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:35:57.571Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +30s 2026-01-29 16:03 UTC] Please r...
+[2026-01-29T16:35:57.572Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:35:57.573Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 16:09 UTC] I moved i...
+[2026-01-29T16:35:57.573Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:35:57.573Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:12 UTC] OK, now t...
+[2026-01-29T16:35:57.574Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:35:57.575Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:19 UTC] Looking a...
+[2026-01-29T16:36:05.666Z] Model switched: Reasoning enabled
+[2026-01-29T16:36:05.671Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:21 UTC] Check you...
+[2026-01-29T16:36:05.671Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:36:05.671Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +45s 2026-01-29 16:22 UTC] Yes, let...
+[2026-01-29T16:36:05.672Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:36:05.672Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +25s 2026-01-29 16:23 UTC] What is ...
+[2026-01-29T16:36:05.673Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:36:05.673Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +39s 2026-01-29 16:25 UTC] What is ...
+[2026-01-29T16:36:11.137Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:36:11.137Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +20s 2026-01-29 16:26 UTC] Write a ...
+[2026-01-29T16:36:15.158Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:36:15.158Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 16:30 UTC] Yes, plea...
+[2026-01-29T16:36:15.159Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:36:15.159Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +46s 2026-01-29 16:32 UTC] Tell me ...
+[2026-01-29T16:36:15.160Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:36:15.160Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:34 UTC] Write a c...
+[2026-01-29T16:36:19.184Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:40:29.965Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +4m 2026-01-29 16:40 UTC] Let’s giv...
+[2026-01-29T16:40:33.970Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:41:52.774Z] AMSS Monitor stopping...
+[2026-01-29T16:43:20.229Z] AMSS Monitor starting...
+[2026-01-29T16:43:20.230Z] Reaction handler initialized
+[2026-01-29T16:43:20.231Z] AMSS Monitor started successfully
+[2026-01-29T16:43:20.738Z] Processing user message: A new session was started via /new or /reset. Say hi briefly (1-2 sentences) and ask what the user w...
+[2026-01-29T16:43:20.740Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:43:20.740Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +30s 2026-01-29 16:03 UTC] Please r...
+[2026-01-29T16:43:20.741Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:43:20.742Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 16:09 UTC] I moved i...
+[2026-01-29T16:43:20.742Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:43:20.743Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:12 UTC] OK, now t...
+[2026-01-29T16:43:20.743Z] No model change needed: No task detected, no model change needed
+[2026-01-29T16:43:20.744Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:19 UTC] Looking a...
+[2026-01-29T16:43:28.906Z] Model switched: Reasoning enabled
+[2026-01-29T16:43:28.911Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:21 UTC] Check you...
+[2026-01-29T16:43:28.911Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:43:28.912Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +45s 2026-01-29 16:22 UTC] Yes, let...
+[2026-01-29T16:43:28.912Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:43:28.913Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +25s 2026-01-29 16:23 UTC] What is ...
+[2026-01-29T16:43:28.913Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:43:28.914Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +39s 2026-01-29 16:25 UTC] What is ...
+[2026-01-29T16:43:34.547Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:43:34.547Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +20s 2026-01-29 16:26 UTC] Write a ...
+[2026-01-29T16:43:38.801Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:43:38.801Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 16:30 UTC] Yes, plea...
+[2026-01-29T16:43:38.802Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:43:38.803Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +46s 2026-01-29 16:32 UTC] Tell me ...
+[2026-01-29T16:43:38.803Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:43:38.804Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 16:34 UTC] Write a c...
+[2026-01-29T16:43:42.902Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:43:42.903Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +4m 2026-01-29 16:40 UTC] Let’s giv...
+[2026-01-29T16:43:46.965Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:48:08.491Z] Processing user message: System: [2026-01-29 16:43:23 UTC] Signal reaction added: ❤️ by Eric Martin msg 1769704870826 from uu...
+[2026-01-29T16:48:12.598Z] No model change needed: Continuing task "planning"
+[2026-01-29T16:49:57.039Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +56s 2026-01-29 16:49 UTC] Think ab...
+[2026-01-29T16:49:57.040Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T16:54:50.738Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +4m 2026-01-29 16:54 UTC] I love wh...
+[2026-01-29T16:54:50.739Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T17:01:26.055Z] Processing user message: System: [2026-01-29 16:54:58 UTC] Signal reaction added: ❤️ by Eric Martin msg 1769705435748 from uu...
+[2026-01-29T17:01:26.056Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T17:01:31.918Z] AMSS Monitor stopping...
+[2026-01-29T17:02:24.626Z] AMSS Monitor starting...
+[2026-01-29T17:02:24.633Z] Reaction handler initialized
+[2026-01-29T17:02:24.635Z] Starting from line 335 (skipping old messages)
+[2026-01-29T17:02:24.636Z] AMSS Monitor started successfully
+[2026-01-29T17:04:56.835Z] Processing user message: System: [2026-01-29 17:04:26 UTC] Signal reaction added: ❤️ by Eric Martin msg 1769706225348 from uu...
+[2026-01-29T17:05:04.984Z] Model switched: Switched from anthropic/claude-opus-4-0 to anthropic/claude-3-7-sonnet-latest
+[2026-01-29T17:06:28.158Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +30s 2026-01-29 17:06 UTC] Oh my Go...
+[2026-01-29T17:06:28.159Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T17:08:29.048Z] Processing user message: System: [2026-01-29 17:07:45 UTC] Signal reaction added: ❤️ by Eric Martin msg 1769706420695 from uu...
+[2026-01-29T17:08:29.049Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T17:11:14.344Z] Processing user message: System: [2026-01-29 17:09:07 UTC] Signal reaction added: 🤯 by Eric Martin msg 1769706420695 from uu...
+[2026-01-29T17:11:14.344Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T17:14:18.270Z] Processing user message: System: [2026-01-29 17:12:51 UTC] Signal reaction added: ❣️ by Eric Martin msg 1769706701884 from uu...
+[2026-01-29T17:14:26.151Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:14:57.916Z] Processing user message: [Queued messages while agent was busy]
+
+---
+Queued #1
+[Signal Eric Martin id:uuid:af6476c4-e95a-4bb1...
+[2026-01-29T17:14:57.916Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:15:24.172Z] Processing user message: [Queued messages while agent was busy]
+
+---
+Queued #1
+[Signal Eric Martin id:uuid:af6476c4-e95a-4bb1...
+[2026-01-29T17:15:32.150Z] Model switched: Switched from anthropic/claude-opus-4-0 to anthropic/claude-3-haiku-20240307
+[2026-01-29T17:15:48.145Z] Processing user message: [Queued messages while agent was busy]
+
+---
+Queued #1
+[Signal Eric Martin id:uuid:af6476c4-e95a-4bb1...
+[2026-01-29T17:15:48.146Z] No model change needed: Continuing current task, no model change needed
+[2026-01-29T17:19:34.912Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 17:19 UTC] A couple ...
+[2026-01-29T17:19:42.718Z] Model switched: Task completed. Switched from anthropic/claude-opus-4-0 to anthropic/claude-3-7-sonnet-latest
+[2026-01-29T17:21:24.543Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 17:21 UTC] Let’s abs...
+[2026-01-29T17:21:24.544Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:28:58.022Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 17:28 UTC] Design me...
+[2026-01-29T17:28:58.023Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:31:49.939Z] Processing user message: System: [2026-01-29 17:30:44 UTC] Exec completed (amber-nu, code 0) :: ontend: Readline debconf: una...
+[2026-01-29T17:31:49.939Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:33:12.743Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +53s 2026-01-29 17:33 UTC] I am dow...
+[2026-01-29T17:33:12.743Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:34:02.199Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +30s 2026-01-29 17:34 UTC] Yep, get...
+[2026-01-29T17:34:02.199Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:37:24.500Z] Processing user message: System: [2026-01-29 17:34:17 UTC] Signal reaction added: 🙌 by Eric Martin msg 1769708010601 from uu...
+[2026-01-29T17:37:24.501Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:40:52.143Z] Processing user message: [media attached: /home/ubuntu/.clawdbot/media/inbound/2ce60675-0b1e-46d2-ae50-983a36ebb4fd.jpg (imag...
+[2026-01-29T17:40:52.143Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:42:18.511Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 17:42 UTC] Oh, got i...
+[2026-01-29T17:42:18.512Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:54:36.925Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +11m 2026-01-29 17:54 UTC] Honestly...
+[2026-01-29T17:54:36.926Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:55:35.506Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +35s 2026-01-29 17:55 UTC] No, you ...
+[2026-01-29T17:55:35.506Z] No model change needed: No task detected, no model change needed
+[2026-01-29T17:57:33.528Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 17:57 UTC] I do have...
+[2026-01-29T17:57:33.528Z] No model change needed: No task detected, no model change needed
+[2026-01-29T18:00:11.534Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 18:00 UTC] Is this A...
+[2026-01-29T18:00:11.534Z] No model change needed: No task detected, no model change needed
+[2026-01-29T18:01:48.189Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 18:01 UTC] Well, I d...
+[2026-01-29T18:01:48.190Z] No model change needed: No task detected, no model change needed
+[2026-01-29T18:02:56.217Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +50s 2026-01-29 18:02 UTC] I’d pref...
+[2026-01-29T18:02:56.221Z] No model change needed: No task detected, no model change needed
+[2026-01-29T18:11:57.933Z] AMSS Monitor stopping...
+[2026-01-29T18:12:22.561Z] AMSS Monitor starting...
+[2026-01-29T18:12:22.623Z] Reaction handler initialized
+[2026-01-29T18:12:22.629Z] No active session found
+[2026-01-29T18:12:22.630Z] AMSS Monitor started successfully
+[2026-01-29T18:12:27.634Z] Reaction handler initialized
+[2026-01-29T18:12:27.635Z] No active session found
+[2026-01-29T18:12:32.637Z] Reaction handler initialized
+[2026-01-29T18:12:32.638Z] No active session found
+[2026-01-29T18:12:37.643Z] Reaction handler initialized
+[2026-01-29T18:12:37.644Z] No active session found
+[2026-01-29T18:12:42.648Z] Reaction handler initialized
+[2026-01-29T18:12:42.648Z] No active session found
+[2026-01-29T18:12:47.650Z] Reaction handler initialized
+[2026-01-29T18:12:47.650Z] No active session found
+[2026-01-29T18:12:52.656Z] Reaction handler initialized
+[2026-01-29T18:12:52.657Z] No active session found
+[2026-01-29T18:12:57.658Z] Reaction handler initialized
+[2026-01-29T18:12:57.658Z] No active session found
+[2026-01-29T18:13:02.660Z] Reaction handler initialized
+[2026-01-29T18:13:02.660Z] No active session found
+[2026-01-29T18:13:07.663Z] Reaction handler initialized
+[2026-01-29T18:13:07.664Z] No active session found
+[2026-01-29T18:13:12.669Z] Reaction handler initialized
+[2026-01-29T18:13:12.669Z] No active session found
+[2026-01-29T18:13:17.675Z] Reaction handler initialized
+[2026-01-29T18:13:17.675Z] No active session found
+[2026-01-29T18:13:22.679Z] Reaction handler initialized
+[2026-01-29T18:13:22.680Z] No active session found
+[2026-01-29T18:13:27.685Z] Reaction handler initialized
+[2026-01-29T18:13:27.685Z] No active session found
+[2026-01-29T18:13:32.686Z] Reaction handler initialized
+[2026-01-29T18:13:32.686Z] No active session found
+[2026-01-29T18:13:37.691Z] Reaction handler initialized
+[2026-01-29T18:13:37.691Z] No active session found
+[2026-01-29T18:13:42.697Z] Reaction handler initialized
+[2026-01-29T18:13:42.697Z] No active session found
+[2026-01-29T18:13:47.703Z] Reaction handler initialized
+[2026-01-29T18:13:47.703Z] No active session found
+[2026-01-29T18:13:52.705Z] Reaction handler initialized
+[2026-01-29T18:13:52.706Z] No active session found
+[2026-01-29T18:13:57.711Z] Reaction handler initialized
+[2026-01-29T18:13:57.712Z] No active session found
+[2026-01-29T18:14:02.715Z] Reaction handler initialized
+[2026-01-29T18:14:02.716Z] No active session found
+[2026-01-29T18:14:07.721Z] Reaction handler initialized
+[2026-01-29T18:14:07.722Z] No active session found
+[2026-01-29T18:14:12.727Z] Reaction handler initialized
+[2026-01-29T18:14:12.728Z] No active session found
+[2026-01-29T18:14:17.733Z] Reaction handler initialized
+[2026-01-29T18:14:17.734Z] No active session found
+[2026-01-29T18:14:22.739Z] Reaction handler initialized
+[2026-01-29T18:14:22.740Z] No active session found
+[2026-01-29T18:14:27.745Z] Reaction handler initialized
+[2026-01-29T18:14:27.745Z] No active session found
+[2026-01-29T18:14:32.747Z] Reaction handler initialized
+[2026-01-29T18:14:32.747Z] No active session found
+[2026-01-29T18:14:37.753Z] Reaction handler initialized
+[2026-01-29T18:14:37.753Z] No active session found
+[2026-01-29T18:14:42.754Z] Reaction handler initialized
+[2026-01-29T18:14:42.754Z] No active session found
+[2026-01-29T18:14:47.759Z] Reaction handler initialized
+[2026-01-29T18:14:47.759Z] No active session found
+[2026-01-29T18:14:52.761Z] Reaction handler initialized
+[2026-01-29T18:14:52.761Z] No active session found
+[2026-01-29T18:14:57.766Z] Reaction handler initialized
+[2026-01-29T18:14:57.767Z] No active session found
+[2026-01-29T18:15:02.772Z] Reaction handler initialized
+[2026-01-29T18:15:02.773Z] No active session found
+[2026-01-29T18:15:07.779Z] Reaction handler initialized
+[2026-01-29T18:15:07.779Z] No active session found
+[2026-01-29T18:15:12.784Z] Reaction handler initialized
+[2026-01-29T18:15:12.784Z] No active session found
+[2026-01-29T18:15:17.790Z] Reaction handler initialized
+[2026-01-29T18:15:17.790Z] No active session found
+[2026-01-29T18:15:22.795Z] Reaction handler initialized
+[2026-01-29T18:15:22.795Z] No active session found
+[2026-01-29T18:15:27.799Z] Reaction handler initialized
+[2026-01-29T18:15:27.800Z] No active session found
+[2026-01-29T18:15:32.805Z] Reaction handler initialized
+[2026-01-29T18:15:32.806Z] No active session found
+[2026-01-29T18:15:37.811Z] Reaction handler initialized
+[2026-01-29T18:15:37.811Z] No active session found
+[2026-01-29T18:15:42.816Z] Reaction handler initialized
+[2026-01-29T18:15:42.816Z] No active session found
+[2026-01-29T18:15:47.822Z] Reaction handler initialized
+[2026-01-29T18:15:47.822Z] No active session found
+[2026-01-29T18:15:52.826Z] Reaction handler initialized
+[2026-01-29T18:15:52.826Z] No active session found
+[2026-01-29T18:15:57.832Z] Reaction handler initialized
+[2026-01-29T18:15:57.832Z] No active session found
+[2026-01-29T18:16:02.838Z] Reaction handler initialized
+[2026-01-29T18:16:02.838Z] No active session found
+[2026-01-29T18:16:07.844Z] Reaction handler initialized
+[2026-01-29T18:16:07.844Z] No active session found
+[2026-01-29T18:16:12.849Z] Reaction handler initialized
+[2026-01-29T18:16:12.850Z] No active session found
+[2026-01-29T18:16:17.855Z] Reaction handler initialized
+[2026-01-29T18:16:17.856Z] No active session found
+[2026-01-29T18:16:22.861Z] Reaction handler initialized
+[2026-01-29T18:16:22.861Z] No active session found
+[2026-01-29T18:16:27.867Z] Reaction handler initialized
+[2026-01-29T18:16:27.867Z] No active session found
+[2026-01-29T18:16:32.870Z] Reaction handler initialized
+[2026-01-29T18:16:32.870Z] No active session found
+[2026-01-29T18:16:37.876Z] Reaction handler initialized
+[2026-01-29T18:16:37.876Z] No active session found
+[2026-01-29T18:16:42.882Z] Reaction handler initialized
+[2026-01-29T18:16:42.882Z] No active session found
+[2026-01-29T18:16:47.888Z] Reaction handler initialized
+[2026-01-29T18:16:47.888Z] No active session found
+[2026-01-29T18:16:52.892Z] Reaction handler initialized
+[2026-01-29T18:16:52.892Z] No active session found
+[2026-01-29T18:16:57.898Z] Reaction handler initialized
+[2026-01-29T18:16:57.898Z] No active session found
+[2026-01-29T18:17:02.900Z] Reaction handler initialized
+[2026-01-29T18:17:02.901Z] No active session found
+[2026-01-29T18:17:07.907Z] Reaction handler initialized
+[2026-01-29T18:17:07.907Z] No active session found
+[2026-01-29T18:17:12.913Z] Reaction handler initialized
+[2026-01-29T18:17:12.913Z] No active session found
+[2026-01-29T18:17:17.919Z] Reaction handler initialized
+[2026-01-29T18:17:17.919Z] No active session found
+[2026-01-29T18:17:22.924Z] Reaction handler initialized
+[2026-01-29T18:17:22.924Z] No active session found
+[2026-01-29T18:17:27.930Z] Reaction handler initialized
+[2026-01-29T18:17:27.930Z] No active session found
+[2026-01-29T18:17:32.933Z] Reaction handler initialized
+[2026-01-29T18:17:32.933Z] No active session found
+[2026-01-29T18:17:37.939Z] Reaction handler initialized
+[2026-01-29T18:17:37.939Z] No active session found
+[2026-01-29T18:17:42.945Z] Reaction handler initialized
+[2026-01-29T18:17:42.945Z] No active session found
+[2026-01-29T18:17:47.951Z] Reaction handler initialized
+[2026-01-29T18:17:47.951Z] No active session found
+[2026-01-29T18:17:52.957Z] Reaction handler initialized
+[2026-01-29T18:17:52.957Z] No active session found
+[2026-01-29T18:17:57.963Z] Reaction handler initialized
+[2026-01-29T18:17:57.963Z] No active session found
+[2026-01-29T18:18:02.969Z] Reaction handler initialized
+[2026-01-29T18:18:02.969Z] No active session found
+[2026-01-29T18:18:07.974Z] Reaction handler initialized
+[2026-01-29T18:18:07.975Z] No active session found
+[2026-01-29T18:18:12.980Z] Reaction handler initialized
+[2026-01-29T18:18:12.981Z] No active session found
+[2026-01-29T18:18:17.987Z] Reaction handler initialized
+[2026-01-29T18:18:17.987Z] No active session found
+[2026-01-29T18:18:22.992Z] Reaction handler initialized
+[2026-01-29T18:18:22.993Z] No active session found
+[2026-01-29T18:18:27.998Z] Reaction handler initialized
+[2026-01-29T18:18:27.999Z] No active session found
+[2026-01-29T18:18:33.004Z] Reaction handler initialized
+[2026-01-29T18:18:33.004Z] No active session found
+[2026-01-29T18:18:38.010Z] Reaction handler initialized
+[2026-01-29T18:18:38.010Z] No active session found
+[2026-01-29T18:18:43.016Z] Reaction handler initialized
+[2026-01-29T18:18:43.016Z] No active session found
+[2026-01-29T18:18:48.022Z] Reaction handler initialized
+[2026-01-29T18:18:48.022Z] No active session found
+[2026-01-29T18:18:53.028Z] Reaction handler initialized
+[2026-01-29T18:18:53.028Z] No active session found
+[2026-01-29T18:18:58.034Z] Reaction handler initialized
+[2026-01-29T18:18:58.034Z] No active session found
+[2026-01-29T18:19:03.040Z] Reaction handler initialized
+[2026-01-29T18:19:03.041Z] No active session found
+[2026-01-29T18:19:08.043Z] Reaction handler initialized
+[2026-01-29T18:19:08.043Z] No active session found
+[2026-01-29T18:19:13.049Z] Reaction handler initialized
+[2026-01-29T18:19:13.049Z] No active session found
+[2026-01-29T18:19:18.054Z] Reaction handler initialized
+[2026-01-29T18:19:18.054Z] No active session found
+[2026-01-29T18:19:23.060Z] Reaction handler initialized
+[2026-01-29T18:19:23.060Z] No active session found
+[2026-01-29T18:19:28.065Z] Reaction handler initialized
+[2026-01-29T18:19:28.065Z] No active session found
+[2026-01-29T18:19:33.071Z] Reaction handler initialized
+[2026-01-29T18:19:33.071Z] No active session found
+[2026-01-29T18:19:38.077Z] Reaction handler initialized
+[2026-01-29T18:19:38.077Z] No active session found
+[2026-01-29T18:19:43.082Z] Reaction handler initialized
+[2026-01-29T18:19:43.083Z] No active session found
+[2026-01-29T18:19:48.088Z] Reaction handler initialized
+[2026-01-29T18:19:48.089Z] No active session found
+[2026-01-29T18:19:53.094Z] Reaction handler initialized
+[2026-01-29T18:19:53.095Z] No active session found
+[2026-01-29T18:19:58.100Z] Reaction handler initialized
+[2026-01-29T18:19:58.100Z] No active session found
+[2026-01-29T18:20:03.106Z] Reaction handler initialized
+[2026-01-29T18:20:03.106Z] No active session found
+[2026-01-29T18:20:08.110Z] Reaction handler initialized
+[2026-01-29T18:20:08.111Z] No active session found
+[2026-01-29T18:20:13.116Z] Reaction handler initialized
+[2026-01-29T18:20:13.117Z] No active session found
+[2026-01-29T18:20:18.121Z] Reaction handler initialized
+[2026-01-29T18:20:18.121Z] No active session found
+[2026-01-29T18:20:23.127Z] Reaction handler initialized
+[2026-01-29T18:20:23.127Z] No active session found
+[2026-01-29T18:20:28.133Z] Reaction handler initialized
+[2026-01-29T18:20:28.133Z] No active session found
+[2026-01-29T18:20:33.139Z] Reaction handler initialized
+[2026-01-29T18:20:33.139Z] No active session found
+[2026-01-29T18:20:38.144Z] Reaction handler initialized
+[2026-01-29T18:20:38.144Z] No active session found
+[2026-01-29T18:20:43.150Z] Reaction handler initialized
+[2026-01-29T18:20:43.150Z] No active session found
+[2026-01-29T18:20:48.156Z] Reaction handler initialized
+[2026-01-29T18:20:48.156Z] No active session found
+[2026-01-29T18:20:53.158Z] Reaction handler initialized
+[2026-01-29T18:20:53.158Z] No active session found
+[2026-01-29T18:20:58.160Z] Reaction handler initialized
+[2026-01-29T18:20:58.161Z] No active session found
+[2026-01-29T18:21:03.166Z] Reaction handler initialized
+[2026-01-29T18:21:03.166Z] No active session found
+[2026-01-29T18:21:08.172Z] Reaction handler initialized
+[2026-01-29T18:21:08.172Z] No active session found
+[2026-01-29T18:21:13.177Z] Reaction handler initialized
+[2026-01-29T18:21:13.177Z] No active session found
+[2026-01-29T18:21:18.183Z] Reaction handler initialized
+[2026-01-29T18:21:18.183Z] No active session found
+[2026-01-29T18:21:23.189Z] Reaction handler initialized
+[2026-01-29T18:21:23.189Z] No active session found
+[2026-01-29T18:21:28.195Z] Reaction handler initialized
+[2026-01-29T18:21:28.195Z] No active session found
+[2026-01-29T18:21:33.201Z] Reaction handler initialized
+[2026-01-29T18:21:33.201Z] No active session found
+[2026-01-29T18:21:38.207Z] Reaction handler initialized
+[2026-01-29T18:21:38.207Z] No active session found
+[2026-01-29T18:21:43.213Z] Reaction handler initialized
+[2026-01-29T18:21:43.213Z] No active session found
+[2026-01-29T18:21:48.219Z] Reaction handler initialized
+[2026-01-29T18:21:48.219Z] No active session found
+[2026-01-29T18:21:53.225Z] Reaction handler initialized
+[2026-01-29T18:21:53.225Z] No active session found
+[2026-01-29T18:21:58.226Z] Reaction handler initialized
+[2026-01-29T18:21:58.226Z] No active session found
+[2026-01-29T18:22:03.233Z] Reaction handler initialized
+[2026-01-29T18:22:03.233Z] No active session found
+[2026-01-29T18:22:08.238Z] Reaction handler initialized
+[2026-01-29T18:22:08.238Z] No active session found
+[2026-01-29T18:22:13.244Z] Reaction handler initialized
+[2026-01-29T18:22:13.244Z] No active session found
+[2026-01-29T18:22:18.250Z] Reaction handler initialized
+[2026-01-29T18:22:18.250Z] No active session found
+[2026-01-29T18:22:23.256Z] Reaction handler initialized
+[2026-01-29T18:22:23.256Z] No active session found
+[2026-01-29T18:22:28.259Z] Reaction handler initialized
+[2026-01-29T18:22:28.259Z] No active session found
+[2026-01-29T18:22:33.265Z] Reaction handler initialized
+[2026-01-29T18:22:33.265Z] No active session found
+[2026-01-29T18:22:38.271Z] Reaction handler initialized
+[2026-01-29T18:22:38.271Z] No active session found
+[2026-01-29T18:22:43.272Z] Reaction handler initialized
+[2026-01-29T18:22:43.272Z] No active session found
+[2026-01-29T18:22:48.277Z] Reaction handler initialized
+[2026-01-29T18:22:48.277Z] No active session found
+[2026-01-29T18:22:53.282Z] Reaction handler initialized
+[2026-01-29T18:22:53.283Z] No active session found
+[2026-01-29T18:22:58.289Z] Reaction handler initialized
+[2026-01-29T18:22:58.289Z] No active session found
+[2026-01-29T18:23:03.291Z] Reaction handler initialized
+[2026-01-29T18:23:03.291Z] No active session found
+[2026-01-29T18:23:08.292Z] Reaction handler initialized
+[2026-01-29T18:23:08.292Z] No active session found
+[2026-01-29T18:23:13.297Z] Reaction handler initialized
+[2026-01-29T18:23:13.297Z] No active session found
+[2026-01-29T18:23:18.300Z] Reaction handler initialized
+[2026-01-29T18:23:18.301Z] No active session found
+[2026-01-29T18:23:23.302Z] Reaction handler initialized
+[2026-01-29T18:23:23.302Z] No active session found
+[2026-01-29T18:23:28.307Z] Reaction handler initialized
+[2026-01-29T18:23:28.308Z] No active session found
+[2026-01-29T18:23:33.313Z] Reaction handler initialized
+[2026-01-29T18:23:33.313Z] No active session found
+[2026-01-29T18:23:38.319Z] Reaction handler initialized
+[2026-01-29T18:23:38.319Z] No active session found
+[2026-01-29T18:23:43.324Z] Reaction handler initialized
+[2026-01-29T18:23:43.324Z] No active session found
+[2026-01-29T18:23:48.325Z] Reaction handler initialized
+[2026-01-29T18:23:48.325Z] No active session found
+[2026-01-29T18:23:53.327Z] Reaction handler initialized
+[2026-01-29T18:23:53.328Z] No active session found
+[2026-01-29T18:23:58.330Z] Reaction handler initialized
+[2026-01-29T18:23:58.330Z] No active session found
+[2026-01-29T18:24:03.332Z] Reaction handler initialized
+[2026-01-29T18:24:03.332Z] No active session found
+[2026-01-29T18:24:08.337Z] Reaction handler initialized
+[2026-01-29T18:24:08.337Z] No active session found
+[2026-01-29T18:24:13.343Z] Reaction handler initialized
+[2026-01-29T18:24:13.343Z] No active session found
+[2026-01-29T18:24:18.349Z] Reaction handler initialized
+[2026-01-29T18:24:18.349Z] No active session found
+[2026-01-29T18:24:23.354Z] Reaction handler initialized
+[2026-01-29T18:24:23.355Z] No active session found
+[2026-01-29T18:24:28.358Z] Reaction handler initialized
+[2026-01-29T18:24:28.358Z] No active session found
+[2026-01-29T18:24:33.364Z] Reaction handler initialized
+[2026-01-29T18:24:33.364Z] No active session found
+[2026-01-29T18:24:38.370Z] Reaction handler initialized
+[2026-01-29T18:24:38.370Z] No active session found
+[2026-01-29T18:24:43.376Z] Reaction handler initialized
+[2026-01-29T18:24:43.376Z] No active session found
+[2026-01-29T18:24:48.382Z] Reaction handler initialized
+[2026-01-29T18:24:48.382Z] No active session found
+[2026-01-29T18:24:53.387Z] Reaction handler initialized
+[2026-01-29T18:24:53.388Z] No active session found
+[2026-01-29T18:24:58.391Z] Reaction handler initialized
+[2026-01-29T18:24:58.391Z] No active session found
+[2026-01-29T18:25:03.397Z] Reaction handler initialized
+[2026-01-29T18:25:03.397Z] No active session found
+[2026-01-29T18:25:08.403Z] Reaction handler initialized
+[2026-01-29T18:25:08.403Z] No active session found
+[2026-01-29T18:25:13.409Z] Reaction handler initialized
+[2026-01-29T18:25:13.409Z] No active session found
+[2026-01-29T18:25:18.415Z] Reaction handler initialized
+[2026-01-29T18:25:18.415Z] No active session found
+[2026-01-29T18:25:23.421Z] Reaction handler initialized
+[2026-01-29T18:25:23.421Z] No active session found
+[2026-01-29T18:25:28.423Z] Reaction handler initialized
+[2026-01-29T18:25:28.423Z] No active session found
+[2026-01-29T18:25:33.429Z] Reaction handler initialized
+[2026-01-29T18:25:33.429Z] No active session found
+[2026-01-29T18:25:38.435Z] Reaction handler initialized
+[2026-01-29T18:25:38.435Z] No active session found
+[2026-01-29T18:25:43.441Z] Reaction handler initialized
+[2026-01-29T18:25:43.441Z] No active session found
+[2026-01-29T18:25:48.447Z] Reaction handler initialized
+[2026-01-29T18:25:48.447Z] No active session found
+[2026-01-29T18:25:53.452Z] Reaction handler initialized
+[2026-01-29T18:25:53.452Z] No active session found
+[2026-01-29T18:25:58.453Z] Reaction handler initialized
+[2026-01-29T18:25:58.453Z] No active session found
+[2026-01-29T18:26:03.459Z] Reaction handler initialized
+[2026-01-29T18:26:03.459Z] No active session found
+[2026-01-29T18:26:08.465Z] Reaction handler initialized
+[2026-01-29T18:26:08.465Z] No active session found
+[2026-01-29T18:26:13.471Z] Reaction handler initialized
+[2026-01-29T18:26:13.471Z] No active session found
+[2026-01-29T18:26:18.476Z] Reaction handler initialized
+[2026-01-29T18:26:18.476Z] No active session found
+[2026-01-29T18:26:23.482Z] Reaction handler initialized
+[2026-01-29T18:26:23.482Z] No active session found
+[2026-01-29T18:26:28.488Z] Reaction handler initialized
+[2026-01-29T18:26:28.488Z] No active session found
+[2026-01-29T18:26:33.494Z] Reaction handler initialized
+[2026-01-29T18:26:33.495Z] No active session found
+[2026-01-29T18:26:38.500Z] Reaction handler initialized
+[2026-01-29T18:26:38.500Z] No active session found
+[2026-01-29T18:26:43.506Z] Reaction handler initialized
+[2026-01-29T18:26:43.506Z] No active session found
+[2026-01-29T18:26:48.512Z] Reaction handler initialized
+[2026-01-29T18:26:48.512Z] No active session found
+[2026-01-29T18:26:53.518Z] Reaction handler initialized
+[2026-01-29T18:26:53.518Z] No active session found
+[2026-01-29T18:26:58.523Z] Reaction handler initialized
+[2026-01-29T18:26:58.524Z] No active session found
+[2026-01-29T18:27:03.525Z] Reaction handler initialized
+[2026-01-29T18:27:03.526Z] No active session found
+[2026-01-29T18:27:08.526Z] Reaction handler initialized
+[2026-01-29T18:27:08.527Z] No active session found
+[2026-01-29T18:27:13.532Z] Reaction handler initialized
+[2026-01-29T18:27:13.532Z] No active session found
+[2026-01-29T18:27:18.538Z] Reaction handler initialized
+[2026-01-29T18:27:18.538Z] No active session found
+[2026-01-29T18:27:23.544Z] Reaction handler initialized
+[2026-01-29T18:27:23.544Z] No active session found
+[2026-01-29T18:27:28.546Z] Reaction handler initialized
+[2026-01-29T18:27:28.546Z] No active session found
+[2026-01-29T18:27:33.549Z] Reaction handler initialized
+[2026-01-29T18:27:33.549Z] No active session found
+[2026-01-29T18:27:38.555Z] Reaction handler initialized
+[2026-01-29T18:27:38.556Z] No active session found
+[2026-01-29T18:27:43.561Z] Reaction handler initialized
+[2026-01-29T18:27:43.561Z] No active session found
+[2026-01-29T18:27:48.567Z] Reaction handler initialized
+[2026-01-29T18:27:48.567Z] No active session found
+[2026-01-29T18:27:53.573Z] Reaction handler initialized
+[2026-01-29T18:27:53.573Z] No active session found
+[2026-01-29T18:27:58.575Z] Reaction handler initialized
+[2026-01-29T18:27:58.576Z] No active session found
+[2026-01-29T18:28:03.581Z] Reaction handler initialized
+[2026-01-29T18:28:03.581Z] No active session found
+[2026-01-29T18:28:08.586Z] Reaction handler initialized
+[2026-01-29T18:28:08.586Z] No active session found
+[2026-01-29T18:28:13.591Z] Reaction handler initialized
+[2026-01-29T18:28:13.592Z] No active session found
+[2026-01-29T18:28:18.597Z] Reaction handler initialized
+[2026-01-29T18:28:18.597Z] No active session found
+[2026-01-29T18:28:23.601Z] Reaction handler initialized
+[2026-01-29T18:28:23.601Z] No active session found
+[2026-01-29T18:28:28.606Z] Reaction handler initialized
+[2026-01-29T18:28:28.606Z] No active session found
+[2026-01-29T18:28:33.609Z] Reaction handler initialized
+[2026-01-29T18:28:33.609Z] No active session found
+[2026-01-29T18:28:38.615Z] Reaction handler initialized
+[2026-01-29T18:28:38.615Z] No active session found
+[2026-01-29T18:28:43.621Z] Reaction handler initialized
+[2026-01-29T18:28:43.621Z] No active session found
+[2026-01-29T18:28:48.627Z] Reaction handler initialized
+[2026-01-29T18:28:48.627Z] No active session found
+[2026-01-29T18:28:53.633Z] Reaction handler initialized
+[2026-01-29T18:28:53.633Z] No active session found
+[2026-01-29T18:28:58.639Z] Reaction handler initialized
+[2026-01-29T18:28:58.639Z] No active session found
+[2026-01-29T18:29:03.645Z] Reaction handler initialized
+[2026-01-29T18:29:03.645Z] No active session found
+[2026-01-29T18:29:08.650Z] Reaction handler initialized
+[2026-01-29T18:29:08.651Z] No active session found
+[2026-01-29T18:29:13.656Z] Reaction handler initialized
+[2026-01-29T18:29:13.656Z] No active session found
+[2026-01-29T18:29:18.662Z] Reaction handler initialized
+[2026-01-29T18:29:18.662Z] No active session found
+[2026-01-29T18:29:23.668Z] Reaction handler initialized
+[2026-01-29T18:29:23.668Z] No active session found
+[2026-01-29T18:29:28.670Z] Reaction handler initialized
+[2026-01-29T18:29:28.670Z] No active session found
+[2026-01-29T18:29:33.676Z] Reaction handler initialized
+[2026-01-29T18:29:33.676Z] No active session found
+[2026-01-29T18:29:38.677Z] Reaction handler initialized
+[2026-01-29T18:29:38.677Z] No active session found
+[2026-01-29T18:29:43.683Z] Reaction handler initialized
+[2026-01-29T18:29:43.683Z] No active session found
+[2026-01-29T18:29:48.684Z] Reaction handler initialized
+[2026-01-29T18:29:48.684Z] No active session found
+[2026-01-29T18:29:53.687Z] Reaction handler initialized
+[2026-01-29T18:29:53.687Z] No active session found
+[2026-01-29T18:29:58.693Z] Reaction handler initialized
+[2026-01-29T18:29:58.693Z] No active session found
+[2026-01-29T18:30:03.698Z] Reaction handler initialized
+[2026-01-29T18:30:03.698Z] No active session found
+[2026-01-29T18:30:08.704Z] Reaction handler initialized
+[2026-01-29T18:30:08.704Z] No active session found
+[2026-01-29T18:30:13.710Z] Reaction handler initialized
+[2026-01-29T18:30:13.710Z] No active session found
+[2026-01-29T18:30:18.714Z] Reaction handler initialized
+[2026-01-29T18:30:18.714Z] No active session found
+[2026-01-29T18:30:23.719Z] Reaction handler initialized
+[2026-01-29T18:30:23.719Z] No active session found
+[2026-01-29T18:30:28.725Z] Reaction handler initialized
+[2026-01-29T18:30:28.725Z] No active session found
+[2026-01-29T18:30:33.730Z] Reaction handler initialized
+[2026-01-29T18:30:33.731Z] No active session found
+[2026-01-29T18:30:38.736Z] Reaction handler initialized
+[2026-01-29T18:30:38.736Z] No active session found
+[2026-01-29T18:30:43.742Z] Reaction handler initialized
+[2026-01-29T18:30:43.742Z] No active session found
+[2026-01-29T18:30:48.748Z] Reaction handler initialized
+[2026-01-29T18:30:48.748Z] No active session found
+[2026-01-29T18:30:53.754Z] Reaction handler initialized
+[2026-01-29T18:30:53.754Z] No active session found
+[2026-01-29T18:30:58.759Z] Reaction handler initialized
+[2026-01-29T18:30:58.760Z] No active session found
+[2026-01-29T18:31:03.766Z] Reaction handler initialized
+[2026-01-29T18:31:03.766Z] No active session found
+[2026-01-29T18:31:08.771Z] Reaction handler initialized
+[2026-01-29T18:31:08.771Z] No active session found
+[2026-01-29T18:31:13.777Z] Reaction handler initialized
+[2026-01-29T18:31:13.777Z] No active session found
+[2026-01-29T18:31:18.783Z] Reaction handler initialized
+[2026-01-29T18:31:18.783Z] No active session found
+[2026-01-29T18:31:23.789Z] Reaction handler initialized
+[2026-01-29T18:31:23.789Z] No active session found
+[2026-01-29T18:31:28.795Z] Reaction handler initialized
+[2026-01-29T18:31:28.795Z] No active session found
+[2026-01-29T18:31:33.800Z] Reaction handler initialized
+[2026-01-29T18:31:33.800Z] No active session found
+[2026-01-29T18:31:38.801Z] Reaction handler initialized
+[2026-01-29T18:31:38.801Z] No active session found
+[2026-01-29T18:31:43.807Z] Reaction handler initialized
+[2026-01-29T18:31:43.807Z] No active session found
+[2026-01-29T18:31:48.813Z] Reaction handler initialized
+[2026-01-29T18:31:48.813Z] No active session found
+[2026-01-29T18:31:53.819Z] Reaction handler initialized
+[2026-01-29T18:31:53.819Z] No active session found
+[2026-01-29T18:31:58.825Z] Reaction handler initialized
+[2026-01-29T18:31:58.825Z] No active session found
+[2026-01-29T18:32:03.831Z] Reaction handler initialized
+[2026-01-29T18:32:03.831Z] No active session found
+[2026-01-29T18:32:08.837Z] Reaction handler initialized
+[2026-01-29T18:32:08.837Z] No active session found
+[2026-01-29T18:32:13.843Z] Reaction handler initialized
+[2026-01-29T18:32:13.843Z] No active session found
+[2026-01-29T18:32:18.848Z] Reaction handler initialized
+[2026-01-29T18:32:18.848Z] No active session found
+[2026-01-29T18:32:23.854Z] Reaction handler initialized
+[2026-01-29T18:32:23.854Z] No active session found
+[2026-01-29T18:32:28.856Z] Reaction handler initialized
+[2026-01-29T18:32:28.856Z] No active session found
+[2026-01-29T18:32:33.860Z] Reaction handler initialized
+[2026-01-29T18:32:33.860Z] No active session found
+[2026-01-29T18:32:38.863Z] Reaction handler initialized
+[2026-01-29T18:32:38.863Z] No active session found
+[2026-01-29T18:32:43.869Z] Reaction handler initialized
+[2026-01-29T18:32:43.869Z] No active session found
+[2026-01-29T18:32:48.874Z] Reaction handler initialized
+[2026-01-29T18:32:48.874Z] No active session found
+[2026-01-29T18:32:53.881Z] Reaction handler initialized
+[2026-01-29T18:32:53.881Z] No active session found
+[2026-01-29T18:32:58.886Z] Reaction handler initialized
+[2026-01-29T18:32:58.886Z] No active session found
+[2026-01-29T18:33:03.892Z] Reaction handler initialized
+[2026-01-29T18:33:03.892Z] No active session found
+[2026-01-29T18:33:08.898Z] Reaction handler initialized
+[2026-01-29T18:33:08.898Z] No active session found
+[2026-01-29T18:33:13.903Z] Reaction handler initialized
+[2026-01-29T18:33:13.904Z] No active session found
+[2026-01-29T18:33:18.910Z] Reaction handler initialized
+[2026-01-29T18:33:18.910Z] No active session found
+[2026-01-29T18:33:23.916Z] Reaction handler initialized
+[2026-01-29T18:33:23.916Z] No active session found
+[2026-01-29T18:33:28.921Z] Reaction handler initialized
+[2026-01-29T18:33:28.921Z] No active session found
+[2026-01-29T18:33:33.927Z] Reaction handler initialized
+[2026-01-29T18:33:33.927Z] No active session found
+[2026-01-29T18:33:38.933Z] Reaction handler initialized
+[2026-01-29T18:33:38.933Z] No active session found
+[2026-01-29T18:33:43.939Z] Reaction handler initialized
+[2026-01-29T18:33:43.939Z] No active session found
+[2026-01-29T18:33:48.945Z] Reaction handler initialized
+[2026-01-29T18:33:48.945Z] No active session found
+[2026-01-29T18:33:53.948Z] Reaction handler initialized
+[2026-01-29T18:33:53.948Z] No active session found
+[2026-01-29T18:33:58.950Z] Reaction handler initialized
+[2026-01-29T18:33:58.950Z] No active session found
+[2026-01-29T18:34:03.956Z] Reaction handler initialized
+[2026-01-29T18:34:03.956Z] No active session found
+[2026-01-29T18:34:08.961Z] Reaction handler initialized
+[2026-01-29T18:34:08.962Z] No active session found
+[2026-01-29T18:34:13.967Z] Reaction handler initialized
+[2026-01-29T18:34:13.967Z] No active session found
+[2026-01-29T18:34:18.973Z] Reaction handler initialized
+[2026-01-29T18:34:18.973Z] No active session found
+[2026-01-29T18:34:23.980Z] Reaction handler initialized
+[2026-01-29T18:34:23.980Z] No active session found
+[2026-01-29T18:34:28.986Z] Reaction handler initialized
+[2026-01-29T18:34:28.986Z] No active session found
+[2026-01-29T18:34:33.991Z] Reaction handler initialized
+[2026-01-29T18:34:33.992Z] No active session found
+[2026-01-29T18:34:38.998Z] Reaction handler initialized
+[2026-01-29T18:34:38.998Z] No active session found
+[2026-01-29T18:34:44.004Z] Reaction handler initialized
+[2026-01-29T18:34:44.004Z] No active session found
+[2026-01-29T18:34:49.010Z] Reaction handler initialized
+[2026-01-29T18:34:49.010Z] No active session found
+[2026-01-29T18:34:54.017Z] Reaction handler initialized
+[2026-01-29T18:34:54.017Z] No active session found
+[2026-01-29T18:34:59.022Z] Reaction handler initialized
+[2026-01-29T18:34:59.023Z] No active session found
+[2026-01-29T18:35:04.028Z] Reaction handler initialized
+[2026-01-29T18:35:04.028Z] No active session found
+[2026-01-29T18:35:09.034Z] Reaction handler initialized
+[2026-01-29T18:35:09.034Z] No active session found
+[2026-01-29T18:35:14.039Z] Reaction handler initialized
+[2026-01-29T18:35:14.039Z] No active session found
+[2026-01-29T18:35:19.045Z] Reaction handler initialized
+[2026-01-29T18:35:19.045Z] No active session found
+[2026-01-29T18:35:24.050Z] Reaction handler initialized
+[2026-01-29T18:35:24.051Z] No active session found
+[2026-01-29T18:35:29.056Z] Reaction handler initialized
+[2026-01-29T18:35:29.057Z] No active session found
+[2026-01-29T18:35:34.062Z] Reaction handler initialized
+[2026-01-29T18:35:34.062Z] No active session found
+[2026-01-29T18:35:39.068Z] Reaction handler initialized
+[2026-01-29T18:35:39.068Z] No active session found
+[2026-01-29T18:35:44.074Z] Reaction handler initialized
+[2026-01-29T18:35:44.074Z] No active session found
+[2026-01-29T18:35:49.080Z] Reaction handler initialized
+[2026-01-29T18:35:49.080Z] No active session found
+[2026-01-29T18:35:54.082Z] Reaction handler initialized
+[2026-01-29T18:35:54.083Z] No active session found
+[2026-01-29T18:35:59.086Z] Reaction handler initialized
+[2026-01-29T18:35:59.087Z] No active session found
+[2026-01-29T18:36:04.092Z] Reaction handler initialized
+[2026-01-29T18:36:04.092Z] No active session found
+[2026-01-29T18:36:09.097Z] Reaction handler initialized
+[2026-01-29T18:36:09.097Z] No active session found
+[2026-01-29T18:36:14.103Z] Reaction handler initialized
+[2026-01-29T18:36:14.103Z] No active session found
+[2026-01-29T18:36:19.108Z] Reaction handler initialized
+[2026-01-29T18:36:19.109Z] No active session found
+[2026-01-29T18:36:24.115Z] Reaction handler initialized
+[2026-01-29T18:36:24.115Z] No active session found
+[2026-01-29T18:36:29.117Z] Reaction handler initialized
+[2026-01-29T18:36:29.118Z] No active session found
+[2026-01-29T18:36:34.123Z] Reaction handler initialized
+[2026-01-29T18:36:34.123Z] No active session found
+[2026-01-29T18:36:39.128Z] Reaction handler initialized
+[2026-01-29T18:36:39.128Z] No active session found
+[2026-01-29T18:36:44.132Z] Reaction handler initialized
+[2026-01-29T18:36:44.132Z] No active session found
+[2026-01-29T18:36:49.137Z] Reaction handler initialized
+[2026-01-29T18:36:49.137Z] No active session found
+[2026-01-29T18:36:54.143Z] Reaction handler initialized
+[2026-01-29T18:36:54.143Z] No active session found
+[2026-01-29T18:36:59.149Z] Reaction handler initialized
+[2026-01-29T18:36:59.149Z] No active session found
+[2026-01-29T18:37:04.155Z] Reaction handler initialized
+[2026-01-29T18:37:04.155Z] No active session found
+[2026-01-29T18:37:09.162Z] Reaction handler initialized
+[2026-01-29T18:37:09.162Z] No active session found
+[2026-01-29T18:37:14.166Z] Reaction handler initialized
+[2026-01-29T18:37:14.167Z] No active session found
+[2026-01-29T18:37:19.168Z] Reaction handler initialized
+[2026-01-29T18:37:19.168Z] No active session found
+[2026-01-29T18:37:24.174Z] Reaction handler initialized
+[2026-01-29T18:37:24.174Z] No active session found
+[2026-01-29T18:37:29.180Z] Reaction handler initialized
+[2026-01-29T18:37:29.180Z] No active session found
+[2026-01-29T18:37:34.186Z] Reaction handler initialized
+[2026-01-29T18:37:34.186Z] No active session found
+[2026-01-29T18:37:39.189Z] Reaction handler initialized
+[2026-01-29T18:37:39.189Z] No active session found
+[2026-01-29T18:37:44.195Z] Reaction handler initialized
+[2026-01-29T18:37:44.195Z] No active session found
+[2026-01-29T18:37:49.200Z] Reaction handler initialized
+[2026-01-29T18:37:49.201Z] No active session found
+[2026-01-29T18:37:54.207Z] Reaction handler initialized
+[2026-01-29T18:37:54.208Z] No active session found
+[2026-01-29T18:37:59.213Z] Reaction handler initialized
+[2026-01-29T18:37:59.213Z] No active session found
+[2026-01-29T18:38:04.219Z] Reaction handler initialized
+[2026-01-29T18:38:04.219Z] No active session found
+[2026-01-29T18:38:09.224Z] Reaction handler initialized
+[2026-01-29T18:38:09.224Z] No active session found
+[2026-01-29T18:38:14.230Z] Reaction handler initialized
+[2026-01-29T18:38:14.230Z] No active session found
+[2026-01-29T18:38:19.236Z] Reaction handler initialized
+[2026-01-29T18:38:19.236Z] No active session found
+[2026-01-29T18:38:24.241Z] Reaction handler initialized
+[2026-01-29T18:38:24.241Z] No active session found
+[2026-01-29T18:38:29.244Z] Reaction handler initialized
+[2026-01-29T18:38:29.244Z] No active session found
+[2026-01-29T18:38:34.250Z] Reaction handler initialized
+[2026-01-29T18:38:34.250Z] No active session found
+[2026-01-29T18:38:39.256Z] Reaction handler initialized
+[2026-01-29T18:38:39.256Z] No active session found
+[2026-01-29T18:38:44.260Z] Reaction handler initialized
+[2026-01-29T18:38:44.261Z] No active session found
+[2026-01-29T18:38:49.265Z] Reaction handler initialized
+[2026-01-29T18:38:49.265Z] No active session found
+[2026-01-29T18:38:54.272Z] Reaction handler initialized
+[2026-01-29T18:38:54.272Z] No active session found
+[2026-01-29T18:38:59.273Z] Reaction handler initialized
+[2026-01-29T18:38:59.273Z] No active session found
+[2026-01-29T18:39:04.279Z] Reaction handler initialized
+[2026-01-29T18:39:04.279Z] No active session found
+[2026-01-29T18:39:09.285Z] Reaction handler initialized
+[2026-01-29T18:39:09.285Z] No active session found
+[2026-01-29T18:39:14.290Z] Reaction handler initialized
+[2026-01-29T18:39:14.291Z] No active session found
+[2026-01-29T18:39:19.297Z] Reaction handler initialized
+[2026-01-29T18:39:19.297Z] No active session found
+[2026-01-29T18:39:24.303Z] Reaction handler initialized
+[2026-01-29T18:39:24.304Z] No active session found
+[2026-01-29T18:39:29.306Z] Reaction handler initialized
+[2026-01-29T18:39:29.306Z] No active session found
+[2026-01-29T18:39:34.312Z] Reaction handler initialized
+[2026-01-29T18:39:34.312Z] No active session found
+[2026-01-29T18:39:39.313Z] Reaction handler initialized
+[2026-01-29T18:39:39.313Z] No active session found
+[2026-01-29T18:39:44.317Z] Reaction handler initialized
+[2026-01-29T18:39:44.318Z] No active session found
+[2026-01-29T18:39:49.323Z] Reaction handler initialized
+[2026-01-29T18:39:49.323Z] No active session found
+[2026-01-29T18:39:54.331Z] Reaction handler initialized
+[2026-01-29T18:39:54.331Z] No active session found
+[2026-01-29T18:39:59.336Z] Reaction handler initialized
+[2026-01-29T18:39:59.336Z] No active session found
+[2026-01-29T18:40:04.342Z] Reaction handler initialized
+[2026-01-29T18:40:04.342Z] No active session found
+[2026-01-29T18:40:09.348Z] Reaction handler initialized
+[2026-01-29T18:40:09.348Z] No active session found
+[2026-01-29T18:40:14.353Z] Reaction handler initialized
+[2026-01-29T18:40:14.354Z] No active session found
+[2026-01-29T18:40:19.359Z] Reaction handler initialized
+[2026-01-29T18:40:19.359Z] No active session found
+[2026-01-29T18:40:24.364Z] Reaction handler initialized
+[2026-01-29T18:40:24.364Z] No active session found
+[2026-01-29T18:40:29.369Z] Reaction handler initialized
+[2026-01-29T18:40:29.369Z] No active session found
+[2026-01-29T18:40:34.374Z] Reaction handler initialized
+[2026-01-29T18:40:34.375Z] No active session found
+[2026-01-29T18:40:39.380Z] Reaction handler initialized
+[2026-01-29T18:40:39.380Z] No active session found
+[2026-01-29T18:40:44.382Z] Reaction handler initialized
+[2026-01-29T18:40:44.382Z] No active session found
+[2026-01-29T18:40:49.388Z] Reaction handler initialized
+[2026-01-29T18:40:49.388Z] No active session found
+[2026-01-29T18:40:54.393Z] Reaction handler initialized
+[2026-01-29T18:40:54.394Z] No active session found
+[2026-01-29T18:40:59.399Z] Reaction handler initialized
+[2026-01-29T18:40:59.400Z] No active session found
+[2026-01-29T18:41:04.405Z] Reaction handler initialized
+[2026-01-29T18:41:04.406Z] No active session found
+[2026-01-29T18:41:09.409Z] Reaction handler initialized
+[2026-01-29T18:41:09.409Z] No active session found
+[2026-01-29T18:41:14.415Z] Reaction handler initialized
+[2026-01-29T18:41:14.415Z] No active session found
+[2026-01-29T18:41:19.416Z] Reaction handler initialized
+[2026-01-29T18:41:19.416Z] No active session found
+[2026-01-29T18:41:24.422Z] Reaction handler initialized
+[2026-01-29T18:41:24.422Z] No active session found
+[2026-01-29T18:41:29.428Z] Reaction handler initialized
+[2026-01-29T18:41:29.428Z] No active session found
+[2026-01-29T18:41:34.433Z] Reaction handler initialized
+[2026-01-29T18:41:34.434Z] No active session found
+[2026-01-29T18:41:39.440Z] Reaction handler initialized
+[2026-01-29T18:41:39.440Z] No active session found
+[2026-01-29T18:41:44.444Z] Reaction handler initialized
+[2026-01-29T18:41:44.444Z] No active session found
+[2026-01-29T18:41:49.450Z] Reaction handler initialized
+[2026-01-29T18:41:49.450Z] No active session found
+[2026-01-29T18:41:54.456Z] Reaction handler initialized
+[2026-01-29T18:41:54.456Z] No active session found
+[2026-01-29T18:41:59.461Z] Reaction handler initialized
+[2026-01-29T18:41:59.462Z] No active session found
+[2026-01-29T18:42:04.467Z] Reaction handler initialized
+[2026-01-29T18:42:04.467Z] No active session found
+[2026-01-29T18:42:09.473Z] Reaction handler initialized
+[2026-01-29T18:42:09.473Z] No active session found
+[2026-01-29T18:42:14.478Z] Reaction handler initialized
+[2026-01-29T18:42:14.478Z] No active session found
+[2026-01-29T18:42:19.483Z] Reaction handler initialized
+[2026-01-29T18:42:19.483Z] No active session found
+[2026-01-29T18:42:24.485Z] Reaction handler initialized
+[2026-01-29T18:42:24.485Z] No active session found
+[2026-01-29T18:42:29.491Z] Reaction handler initialized
+[2026-01-29T18:42:29.491Z] No active session found
+[2026-01-29T18:42:34.494Z] Reaction handler initialized
+[2026-01-29T18:42:34.494Z] No active session found
+[2026-01-29T18:42:39.499Z] Reaction handler initialized
+[2026-01-29T18:42:39.500Z] No active session found
+[2026-01-29T18:42:44.503Z] Reaction handler initialized
+[2026-01-29T18:42:44.503Z] No active session found
+[2026-01-29T18:42:49.508Z] Reaction handler initialized
+[2026-01-29T18:42:49.508Z] No active session found
+[2026-01-29T18:42:54.511Z] Reaction handler initialized
+[2026-01-29T18:42:54.511Z] No active session found
+[2026-01-29T18:42:59.516Z] Reaction handler initialized
+[2026-01-29T18:42:59.516Z] No active session found
+[2026-01-29T18:43:04.522Z] Reaction handler initialized
+[2026-01-29T18:43:04.522Z] No active session found
+[2026-01-29T18:43:09.528Z] Reaction handler initialized
+[2026-01-29T18:43:09.528Z] No active session found
+[2026-01-29T18:43:14.533Z] Reaction handler initialized
+[2026-01-29T18:43:14.533Z] No active session found
+[2026-01-29T18:43:19.538Z] Reaction handler initialized
+[2026-01-29T18:43:19.539Z] No active session found
+[2026-01-29T18:43:24.545Z] Reaction handler initialized
+[2026-01-29T18:43:24.545Z] No active session found
+[2026-01-29T18:43:29.551Z] Reaction handler initialized
+[2026-01-29T18:43:29.551Z] No active session found
+[2026-01-29T18:43:34.557Z] Reaction handler initialized
+[2026-01-29T18:43:34.557Z] No active session found
+[2026-01-29T18:43:39.563Z] Reaction handler initialized
+[2026-01-29T18:43:39.563Z] No active session found
+[2026-01-29T18:43:44.568Z] Reaction handler initialized
+[2026-01-29T18:43:44.573Z] No active session found
+[2026-01-29T18:43:49.579Z] Reaction handler initialized
+[2026-01-29T18:43:49.579Z] No active session found
+[2026-01-29T18:43:54.585Z] Reaction handler initialized
+[2026-01-29T18:43:54.585Z] No active session found
+[2026-01-29T18:43:59.589Z] Reaction handler initialized
+[2026-01-29T18:43:59.590Z] No active session found
+[2026-01-29T18:44:04.595Z] Reaction handler initialized
+[2026-01-29T18:44:04.595Z] No active session found
+[2026-01-29T18:44:09.600Z] Reaction handler initialized
+[2026-01-29T18:44:09.600Z] No active session found
+[2026-01-29T18:44:14.606Z] Reaction handler initialized
+[2026-01-29T18:44:14.606Z] No active session found
+[2026-01-29T18:44:19.612Z] Reaction handler initialized
+[2026-01-29T18:44:19.612Z] No active session found
+[2026-01-29T18:44:24.617Z] Reaction handler initialized
+[2026-01-29T18:44:24.618Z] No active session found
+[2026-01-29T18:44:29.619Z] Reaction handler initialized
+[2026-01-29T18:44:29.619Z] No active session found
+[2026-01-29T18:44:34.624Z] Reaction handler initialized
+[2026-01-29T18:44:34.624Z] No active session found
+[2026-01-29T18:44:39.630Z] Reaction handler initialized
+[2026-01-29T18:44:39.630Z] No active session found
+[2026-01-29T18:44:44.636Z] Reaction handler initialized
+[2026-01-29T18:44:44.636Z] No active session found
+[2026-01-29T18:44:49.641Z] Reaction handler initialized
+[2026-01-29T18:44:49.642Z] No active session found
+[2026-01-29T18:44:54.647Z] Reaction handler initialized
+[2026-01-29T18:44:54.647Z] No active session found
+[2026-01-29T18:44:59.653Z] Reaction handler initialized
+[2026-01-29T18:44:59.653Z] No active session found
+[2026-01-29T18:45:04.659Z] Reaction handler initialized
+[2026-01-29T18:45:04.659Z] No active session found
+[2026-01-29T18:45:09.665Z] Reaction handler initialized
+[2026-01-29T18:45:09.665Z] No active session found
+[2026-01-29T18:45:14.668Z] Reaction handler initialized
+[2026-01-29T18:45:14.669Z] No active session found
+[2026-01-29T18:45:19.674Z] Reaction handler initialized
+[2026-01-29T18:45:19.674Z] No active session found
+[2026-01-29T18:45:24.677Z] Reaction handler initialized
+[2026-01-29T18:45:24.678Z] No active session found
+[2026-01-29T18:45:29.681Z] Reaction handler initialized
+[2026-01-29T18:45:29.681Z] No active session found
+[2026-01-29T18:45:34.687Z] Reaction handler initialized
+[2026-01-29T18:45:34.687Z] No active session found
+[2026-01-29T18:45:39.692Z] Reaction handler initialized
+[2026-01-29T18:45:39.693Z] No active session found
+[2026-01-29T18:45:44.696Z] Reaction handler initialized
+[2026-01-29T18:45:44.696Z] No active session found
+[2026-01-29T18:45:49.702Z] Reaction handler initialized
+[2026-01-29T18:45:49.702Z] No active session found
+[2026-01-29T18:45:54.708Z] Reaction handler initialized
+[2026-01-29T18:45:54.708Z] No active session found
+[2026-01-29T18:45:59.709Z] Reaction handler initialized
+[2026-01-29T18:45:59.710Z] No active session found
+[2026-01-29T18:46:04.715Z] Reaction handler initialized
+[2026-01-29T18:46:04.716Z] No active session found
+[2026-01-29T18:46:09.723Z] Reaction handler initialized
+[2026-01-29T18:46:09.723Z] No active session found
+[2026-01-29T18:46:14.729Z] Reaction handler initialized
+[2026-01-29T18:46:14.729Z] No active session found
+[2026-01-29T18:46:19.732Z] Reaction handler initialized
+[2026-01-29T18:46:19.733Z] No active session found
+[2026-01-29T18:46:24.738Z] Reaction handler initialized
+[2026-01-29T18:46:24.739Z] No active session found
+[2026-01-29T18:46:29.741Z] Reaction handler initialized
+[2026-01-29T18:46:29.742Z] No active session found
+[2026-01-29T18:46:34.747Z] Reaction handler initialized
+[2026-01-29T18:46:34.747Z] No active session found
+[2026-01-29T18:46:39.754Z] Reaction handler initialized
+[2026-01-29T18:46:39.754Z] No active session found
+[2026-01-29T18:46:44.760Z] Reaction handler initialized
+[2026-01-29T18:46:44.760Z] No active session found
+[2026-01-29T18:46:49.766Z] Reaction handler initialized
+[2026-01-29T18:46:49.766Z] No active session found
+[2026-01-29T18:46:54.772Z] Reaction handler initialized
+[2026-01-29T18:46:54.772Z] No active session found
+[2026-01-29T18:46:59.778Z] Reaction handler initialized
+[2026-01-29T18:46:59.778Z] No active session found
+[2026-01-29T18:47:04.780Z] Reaction handler initialized
+[2026-01-29T18:47:04.780Z] No active session found
+[2026-01-29T18:47:09.787Z] Reaction handler initialized
+[2026-01-29T18:47:09.787Z] No active session found
+[2026-01-29T18:47:14.788Z] Reaction handler initialized
+[2026-01-29T18:47:14.788Z] No active session found
+[2026-01-29T18:47:19.794Z] Reaction handler initialized
+[2026-01-29T18:47:19.794Z] No active session found
+[2026-01-29T18:47:24.800Z] Reaction handler initialized
+[2026-01-29T18:47:24.800Z] No active session found
+[2026-01-29T18:47:29.806Z] Reaction handler initialized
+[2026-01-29T18:47:29.806Z] No active session found
+[2026-01-29T18:47:34.812Z] Reaction handler initialized
+[2026-01-29T18:47:34.812Z] No active session found
+[2026-01-29T18:47:39.817Z] Reaction handler initialized
+[2026-01-29T18:47:39.818Z] No active session found
+[2026-01-29T18:47:44.822Z] Reaction handler initialized
+[2026-01-29T18:47:44.823Z] No active session found
+[2026-01-29T18:47:49.828Z] Reaction handler initialized
+[2026-01-29T18:47:49.829Z] No active session found
+[2026-01-29T18:47:54.835Z] Reaction handler initialized
+[2026-01-29T18:47:54.836Z] No active session found
+[2026-01-29T18:47:59.841Z] Reaction handler initialized
+[2026-01-29T18:47:59.841Z] No active session found
+[2026-01-29T18:48:04.845Z] Reaction handler initialized
+[2026-01-29T18:48:04.845Z] No active session found
+[2026-01-29T18:48:09.848Z] Reaction handler initialized
+[2026-01-29T18:48:09.848Z] No active session found
+[2026-01-29T18:48:14.854Z] Reaction handler initialized
+[2026-01-29T18:48:14.854Z] No active session found
+[2026-01-29T18:48:19.860Z] Reaction handler initialized
+[2026-01-29T18:48:19.860Z] No active session found
+[2026-01-29T18:48:24.866Z] Reaction handler initialized
+[2026-01-29T18:48:24.866Z] No active session found
+[2026-01-29T18:48:29.870Z] Reaction handler initialized
+[2026-01-29T18:48:29.870Z] No active session found
+[2026-01-29T18:48:34.876Z] Reaction handler initialized
+[2026-01-29T18:48:34.877Z] No active session found
+[2026-01-29T18:48:39.882Z] Reaction handler initialized
+[2026-01-29T18:48:39.883Z] No active session found
+[2026-01-29T18:48:44.888Z] Reaction handler initialized
+[2026-01-29T18:48:44.888Z] No active session found
+[2026-01-29T18:48:49.893Z] Reaction handler initialized
+[2026-01-29T18:48:49.893Z] No active session found
+[2026-01-29T18:48:54.900Z] Reaction handler initialized
+[2026-01-29T18:48:54.900Z] No active session found
+[2026-01-29T18:48:59.904Z] Reaction handler initialized
+[2026-01-29T18:48:59.904Z] No active session found
+[2026-01-29T18:49:04.909Z] Reaction handler initialized
+[2026-01-29T18:49:04.909Z] No active session found
+[2026-01-29T18:49:09.915Z] Reaction handler initialized
+[2026-01-29T18:49:09.915Z] No active session found
+[2026-01-29T18:49:14.921Z] Reaction handler initialized
+[2026-01-29T18:49:14.921Z] No active session found
+[2026-01-29T18:49:19.926Z] Reaction handler initialized
+[2026-01-29T18:49:19.927Z] No active session found
+[2026-01-29T18:49:24.934Z] Reaction handler initialized
+[2026-01-29T18:49:24.934Z] No active session found
+[2026-01-29T18:49:29.940Z] Reaction handler initialized
+[2026-01-29T18:49:29.940Z] No active session found
+[2026-01-29T18:49:34.945Z] Reaction handler initialized
+[2026-01-29T18:49:34.945Z] No active session found
+[2026-01-29T18:49:39.951Z] Reaction handler initialized
+[2026-01-29T18:49:39.951Z] No active session found
+[2026-01-29T18:49:44.957Z] Reaction handler initialized
+[2026-01-29T18:49:44.957Z] No active session found
+[2026-01-29T18:49:49.963Z] Reaction handler initialized
+[2026-01-29T18:49:49.963Z] No active session found
+[2026-01-29T18:49:54.970Z] Reaction handler initialized
+[2026-01-29T18:49:54.970Z] No active session found
+[2026-01-29T18:49:59.975Z] Reaction handler initialized
+[2026-01-29T18:49:59.975Z] No active session found
+[2026-01-29T18:50:04.979Z] Reaction handler initialized
+[2026-01-29T18:50:04.979Z] No active session found
+[2026-01-29T18:50:09.984Z] Reaction handler initialized
+[2026-01-29T18:50:09.985Z] No active session found
+[2026-01-29T18:50:14.988Z] Reaction handler initialized
+[2026-01-29T18:50:14.988Z] No active session found
+[2026-01-29T18:50:19.992Z] Reaction handler initialized
+[2026-01-29T18:50:19.992Z] No active session found
+[2026-01-29T18:50:24.998Z] Reaction handler initialized
+[2026-01-29T18:50:24.999Z] No active session found
+[2026-01-29T18:50:30.004Z] Reaction handler initialized
+[2026-01-29T18:50:30.004Z] No active session found
+[2026-01-29T18:50:35.009Z] Reaction handler initialized
+[2026-01-29T18:50:35.010Z] No active session found
+[2026-01-29T18:50:40.015Z] Reaction handler initialized
+[2026-01-29T18:50:40.015Z] No active session found
+[2026-01-29T18:50:45.020Z] Reaction handler initialized
+[2026-01-29T18:50:45.020Z] No active session found
+[2026-01-29T18:50:50.027Z] Reaction handler initialized
+[2026-01-29T18:50:50.027Z] No active session found
+[2026-01-29T18:50:55.032Z] Reaction handler initialized
+[2026-01-29T18:50:55.032Z] No active session found
+[2026-01-29T18:51:00.036Z] Reaction handler initialized
+[2026-01-29T18:51:00.037Z] No active session found
+[2026-01-29T18:51:05.040Z] Reaction handler initialized
+[2026-01-29T18:51:05.040Z] No active session found
+[2026-01-29T18:51:10.045Z] Reaction handler initialized
+[2026-01-29T18:51:10.046Z] No active session found
+[2026-01-29T18:51:15.050Z] Reaction handler initialized
+[2026-01-29T18:51:15.050Z] No active session found
+[2026-01-29T18:51:20.057Z] Reaction handler initialized
+[2026-01-29T18:51:20.057Z] No active session found
+[2026-01-29T18:51:25.063Z] Reaction handler initialized
+[2026-01-29T18:51:25.063Z] No active session found
+[2026-01-29T18:51:30.069Z] Reaction handler initialized
+[2026-01-29T18:51:30.069Z] No active session found
+[2026-01-29T18:51:35.071Z] Reaction handler initialized
+[2026-01-29T18:51:35.071Z] No active session found
+[2026-01-29T18:51:40.076Z] Reaction handler initialized
+[2026-01-29T18:51:40.077Z] No active session found
+[2026-01-29T18:51:45.082Z] Reaction handler initialized
+[2026-01-29T18:51:45.083Z] No active session found
+[2026-01-29T18:51:50.090Z] Reaction handler initialized
+[2026-01-29T18:51:50.090Z] No active session found
+[2026-01-29T18:51:55.095Z] Reaction handler initialized
+[2026-01-29T18:51:55.096Z] No active session found
+[2026-01-29T18:52:00.101Z] Reaction handler initialized
+[2026-01-29T18:52:00.101Z] No active session found
+[2026-01-29T18:52:05.107Z] Reaction handler initialized
+[2026-01-29T18:52:05.107Z] No active session found
+[2026-01-29T18:52:10.112Z] Reaction handler initialized
+[2026-01-29T18:52:10.112Z] No active session found
+[2026-01-29T18:52:15.115Z] Reaction handler initialized
+[2026-01-29T18:52:15.115Z] No active session found
+[2026-01-29T18:52:20.122Z] Reaction handler initialized
+[2026-01-29T18:52:20.122Z] No active session found
+[2026-01-29T18:52:25.128Z] Reaction handler initialized
+[2026-01-29T18:52:25.128Z] No active session found
+[2026-01-29T18:52:30.132Z] Reaction handler initialized
+[2026-01-29T18:52:30.133Z] No active session found
+[2026-01-29T18:52:35.138Z] Reaction handler initialized
+[2026-01-29T18:52:35.138Z] No active session found
+[2026-01-29T18:52:40.141Z] Reaction handler initialized
+[2026-01-29T18:52:40.141Z] No active session found
+[2026-01-29T18:52:45.146Z] Reaction handler initialized
+[2026-01-29T18:52:45.146Z] No active session found
+[2026-01-29T18:52:50.152Z] Reaction handler initialized
+[2026-01-29T18:52:50.152Z] No active session found
+[2026-01-29T18:52:55.159Z] Reaction handler initialized
+[2026-01-29T18:52:55.159Z] No active session found
+[2026-01-29T18:53:00.165Z] Reaction handler initialized
+[2026-01-29T18:53:00.165Z] No active session found
+[2026-01-29T18:53:05.166Z] Reaction handler initialized
+[2026-01-29T18:53:05.167Z] No active session found
+[2026-01-29T18:53:10.172Z] Reaction handler initialized
+[2026-01-29T18:53:10.172Z] No active session found
+[2026-01-29T18:53:15.178Z] Reaction handler initialized
+[2026-01-29T18:53:15.178Z] No active session found
+[2026-01-29T18:53:20.183Z] Reaction handler initialized
+[2026-01-29T18:53:20.183Z] No active session found
+[2026-01-29T18:53:25.189Z] Reaction handler initialized
+[2026-01-29T18:53:25.189Z] No active session found
+[2026-01-29T18:53:30.195Z] Reaction handler initialized
+[2026-01-29T18:53:30.195Z] No active session found
+[2026-01-29T18:53:35.201Z] Reaction handler initialized
+[2026-01-29T18:53:35.201Z] No active session found
+[2026-01-29T18:53:40.205Z] Reaction handler initialized
+[2026-01-29T18:53:40.205Z] No active session found
+[2026-01-29T18:53:45.207Z] Reaction handler initialized
+[2026-01-29T18:53:45.208Z] No active session found
+[2026-01-29T18:53:50.213Z] Reaction handler initialized
+[2026-01-29T18:53:50.213Z] No active session found
+[2026-01-29T18:53:55.216Z] Reaction handler initialized
+[2026-01-29T18:53:55.216Z] No active session found
+[2026-01-29T18:54:00.222Z] Reaction handler initialized
+[2026-01-29T18:54:00.222Z] No active session found
+[2026-01-29T18:54:05.224Z] Reaction handler initialized
+[2026-01-29T18:54:05.224Z] No active session found
+[2026-01-29T18:54:10.230Z] Reaction handler initialized
+[2026-01-29T18:54:10.230Z] No active session found
+[2026-01-29T18:54:15.235Z] Reaction handler initialized
+[2026-01-29T18:54:15.236Z] No active session found
+[2026-01-29T18:54:20.241Z] Reaction handler initialized
+[2026-01-29T18:54:20.241Z] No active session found
+[2026-01-29T18:54:25.247Z] Reaction handler initialized
+[2026-01-29T18:54:25.247Z] No active session found
+[2026-01-29T18:54:30.252Z] Reaction handler initialized
+[2026-01-29T18:54:30.252Z] No active session found
+[2026-01-29T18:54:35.257Z] Reaction handler initialized
+[2026-01-29T18:54:35.258Z] No active session found
+[2026-01-29T18:54:40.263Z] Reaction handler initialized
+[2026-01-29T18:54:40.263Z] No active session found
+[2026-01-29T18:54:45.268Z] Reaction handler initialized
+[2026-01-29T18:54:45.268Z] No active session found
+[2026-01-29T18:54:50.273Z] Reaction handler initialized
+[2026-01-29T18:54:50.274Z] No active session found
+[2026-01-29T18:54:55.277Z] Reaction handler initialized
+[2026-01-29T18:54:55.277Z] No active session found
+[2026-01-29T18:55:00.283Z] Reaction handler initialized
+[2026-01-29T18:55:00.283Z] No active session found
+[2026-01-29T18:55:05.287Z] Reaction handler initialized
+[2026-01-29T18:55:05.287Z] No active session found
+[2026-01-29T18:55:10.293Z] Reaction handler initialized
+[2026-01-29T18:55:10.293Z] No active session found
+[2026-01-29T18:55:15.297Z] Reaction handler initialized
+[2026-01-29T18:55:15.297Z] No active session found
+[2026-01-29T18:55:20.300Z] Reaction handler initialized
+[2026-01-29T18:55:20.300Z] No active session found
+[2026-01-29T18:55:25.306Z] Reaction handler initialized
+[2026-01-29T18:55:25.306Z] No active session found
+[2026-01-29T18:55:30.312Z] Reaction handler initialized
+[2026-01-29T18:55:30.312Z] No active session found
+[2026-01-29T18:55:35.317Z] Reaction handler initialized
+[2026-01-29T18:55:35.317Z] No active session found
+[2026-01-29T18:55:40.323Z] Reaction handler initialized
+[2026-01-29T18:55:40.323Z] No active session found
+[2026-01-29T18:55:45.325Z] Reaction handler initialized
+[2026-01-29T18:55:45.325Z] No active session found
+[2026-01-29T18:55:50.331Z] Reaction handler initialized
+[2026-01-29T18:55:50.331Z] No active session found
+[2026-01-29T18:55:55.334Z] Reaction handler initialized
+[2026-01-29T18:55:55.334Z] No active session found
+[2026-01-29T18:56:00.339Z] Reaction handler initialized
+[2026-01-29T18:56:00.339Z] No active session found
+[2026-01-29T18:56:05.345Z] Reaction handler initialized
+[2026-01-29T18:56:05.345Z] No active session found
+[2026-01-29T18:56:10.351Z] Reaction handler initialized
+[2026-01-29T18:56:10.351Z] No active session found
+[2026-01-29T18:56:15.356Z] Reaction handler initialized
+[2026-01-29T18:56:15.356Z] No active session found
+[2026-01-29T18:56:20.362Z] Reaction handler initialized
+[2026-01-29T18:56:20.362Z] No active session found
+[2026-01-29T18:56:25.364Z] Reaction handler initialized
+[2026-01-29T18:56:25.364Z] No active session found
+[2026-01-29T18:56:30.370Z] Reaction handler initialized
+[2026-01-29T18:56:30.370Z] No active session found
+[2026-01-29T18:56:35.372Z] Reaction handler initialized
+[2026-01-29T18:56:35.372Z] No active session found
+[2026-01-29T18:56:40.379Z] Reaction handler initialized
+[2026-01-29T18:56:40.379Z] No active session found
+[2026-01-29T18:56:45.380Z] Reaction handler initialized
+[2026-01-29T18:56:45.380Z] No active session found
+[2026-01-29T18:56:50.385Z] Reaction handler initialized
+[2026-01-29T18:56:50.385Z] No active session found
+[2026-01-29T18:56:55.391Z] Reaction handler initialized
+[2026-01-29T18:56:55.391Z] No active session found
+[2026-01-29T18:57:00.396Z] Reaction handler initialized
+[2026-01-29T18:57:00.396Z] No active session found
+[2026-01-29T18:57:05.402Z] Reaction handler initialized
+[2026-01-29T18:57:05.402Z] No active session found
+[2026-01-29T18:57:10.409Z] Reaction handler initialized
+[2026-01-29T18:57:10.409Z] No active session found
+[2026-01-29T18:57:15.414Z] Reaction handler initialized
+[2026-01-29T18:57:15.415Z] No active session found
+[2026-01-29T18:57:20.420Z] Reaction handler initialized
+[2026-01-29T18:57:20.420Z] No active session found
+[2026-01-29T18:57:25.425Z] Reaction handler initialized
+[2026-01-29T18:57:25.425Z] No active session found
+[2026-01-29T18:57:30.428Z] Reaction handler initialized
+[2026-01-29T18:57:30.428Z] No active session found
+[2026-01-29T18:57:35.433Z] Reaction handler initialized
+[2026-01-29T18:57:35.433Z] No active session found
+[2026-01-29T18:57:40.439Z] Reaction handler initialized
+[2026-01-29T18:57:40.439Z] No active session found
+[2026-01-29T18:57:45.444Z] Reaction handler initialized
+[2026-01-29T18:57:45.444Z] No active session found
+[2026-01-29T18:57:50.450Z] Reaction handler initialized
+[2026-01-29T18:57:50.450Z] No active session found
+[2026-01-29T18:57:55.456Z] Reaction handler initialized
+[2026-01-29T18:57:55.456Z] No active session found
+[2026-01-29T18:58:00.459Z] Reaction handler initialized
+[2026-01-29T18:58:00.459Z] No active session found
+[2026-01-29T18:58:05.464Z] Reaction handler initialized
+[2026-01-29T18:58:05.465Z] No active session found
+[2026-01-29T18:58:10.470Z] Reaction handler initialized
+[2026-01-29T18:58:10.470Z] No active session found
+[2026-01-29T18:58:15.476Z] Reaction handler initialized
+[2026-01-29T18:58:15.476Z] No active session found
+[2026-01-29T18:58:20.477Z] Reaction handler initialized
+[2026-01-29T18:58:20.478Z] No active session found
+[2026-01-29T18:58:25.480Z] Reaction handler initialized
+[2026-01-29T18:58:25.481Z] No active session found
+[2026-01-29T18:58:30.485Z] Reaction handler initialized
+[2026-01-29T18:58:30.485Z] No active session found
+[2026-01-29T18:58:35.490Z] Reaction handler initialized
+[2026-01-29T18:58:35.490Z] No active session found
+[2026-01-29T18:58:40.494Z] Reaction handler initialized
+[2026-01-29T18:58:40.494Z] No active session found
+[2026-01-29T18:58:45.496Z] Reaction handler initialized
+[2026-01-29T18:58:45.497Z] No active session found
+[2026-01-29T18:58:50.502Z] Reaction handler initialized
+[2026-01-29T18:58:50.503Z] No active session found
+[2026-01-29T18:58:55.508Z] Reaction handler initialized
+[2026-01-29T18:58:55.509Z] No active session found
+[2026-01-29T18:59:00.514Z] Reaction handler initialized
+[2026-01-29T18:59:00.514Z] No active session found
+[2026-01-29T18:59:05.517Z] Reaction handler initialized
+[2026-01-29T18:59:05.517Z] No active session found
+[2026-01-29T18:59:10.520Z] Reaction handler initialized
+[2026-01-29T18:59:10.520Z] No active session found
+[2026-01-29T18:59:15.526Z] Reaction handler initialized
+[2026-01-29T18:59:15.526Z] No active session found
+[2026-01-29T18:59:20.532Z] Reaction handler initialized
+[2026-01-29T18:59:20.532Z] No active session found
+[2026-01-29T18:59:25.538Z] Reaction handler initialized
+[2026-01-29T18:59:25.538Z] No active session found
+[2026-01-29T18:59:30.544Z] Reaction handler initialized
+[2026-01-29T18:59:30.544Z] No active session found
+[2026-01-29T18:59:35.546Z] Reaction handler initialized
+[2026-01-29T18:59:35.546Z] No active session found
+[2026-01-29T18:59:40.552Z] Reaction handler initialized
+[2026-01-29T18:59:40.552Z] No active session found
+[2026-01-29T18:59:45.557Z] Reaction handler initialized
+[2026-01-29T18:59:45.557Z] No active session found
+[2026-01-29T18:59:50.563Z] Reaction handler initialized
+[2026-01-29T18:59:50.563Z] No active session found
+[2026-01-29T18:59:55.570Z] Reaction handler initialized
+[2026-01-29T18:59:55.570Z] No active session found
+[2026-01-29T19:00:00.576Z] Reaction handler initialized
+[2026-01-29T19:00:00.576Z] No active session found
+[2026-01-29T19:00:05.581Z] Reaction handler initialized
+[2026-01-29T19:00:05.582Z] No active session found
+[2026-01-29T19:00:10.587Z] Reaction handler initialized
+[2026-01-29T19:00:10.587Z] No active session found
+[2026-01-29T19:00:15.592Z] Reaction handler initialized
+[2026-01-29T19:00:15.593Z] No active session found
+[2026-01-29T19:00:20.598Z] Reaction handler initialized
+[2026-01-29T19:00:20.599Z] No active session found
+[2026-01-29T19:00:25.604Z] Reaction handler initialized
+[2026-01-29T19:00:25.604Z] No active session found
+[2026-01-29T19:00:30.609Z] Reaction handler initialized
+[2026-01-29T19:00:30.610Z] No active session found
+[2026-01-29T19:00:35.615Z] Reaction handler initialized
+[2026-01-29T19:00:35.615Z] No active session found
+[2026-01-29T19:00:40.620Z] Reaction handler initialized
+[2026-01-29T19:00:40.620Z] No active session found
+[2026-01-29T19:00:45.626Z] Reaction handler initialized
+[2026-01-29T19:00:45.626Z] No active session found
+[2026-01-29T19:00:50.632Z] Reaction handler initialized
+[2026-01-29T19:00:50.632Z] No active session found
+[2026-01-29T19:00:55.638Z] Reaction handler initialized
+[2026-01-29T19:00:55.638Z] No active session found
+[2026-01-29T19:01:00.644Z] Reaction handler initialized
+[2026-01-29T19:01:00.644Z] No active session found
+[2026-01-29T19:01:05.649Z] Reaction handler initialized
+[2026-01-29T19:01:05.650Z] No active session found
+[2026-01-29T19:01:10.656Z] Reaction handler initialized
+[2026-01-29T19:01:10.656Z] No active session found
+[2026-01-29T19:01:15.661Z] Reaction handler initialized
+[2026-01-29T19:01:15.662Z] No active session found
+[2026-01-29T19:01:20.669Z] Reaction handler initialized
+[2026-01-29T19:01:20.669Z] No active session found
+[2026-01-29T19:01:25.675Z] Reaction handler initialized
+[2026-01-29T19:01:25.675Z] No active session found
+[2026-01-29T19:01:30.681Z] Reaction handler initialized
+[2026-01-29T19:01:30.681Z] No active session found
+[2026-01-29T19:01:35.684Z] Reaction handler initialized
+[2026-01-29T19:01:35.684Z] No active session found
+[2026-01-29T19:01:40.690Z] Reaction handler initialized
+[2026-01-29T19:01:40.690Z] No active session found
+[2026-01-29T19:01:45.696Z] Reaction handler initialized
+[2026-01-29T19:01:45.696Z] No active session found
+[2026-01-29T19:01:50.703Z] Reaction handler initialized
+[2026-01-29T19:01:50.703Z] No active session found
+[2026-01-29T19:01:55.709Z] Reaction handler initialized
+[2026-01-29T19:01:55.709Z] No active session found
+[2026-01-29T19:02:00.715Z] Reaction handler initialized
+[2026-01-29T19:02:00.715Z] No active session found
+[2026-01-29T19:02:05.721Z] Reaction handler initialized
+[2026-01-29T19:02:05.721Z] No active session found
+[2026-01-29T19:02:10.722Z] Reaction handler initialized
+[2026-01-29T19:02:10.722Z] No active session found
+[2026-01-29T19:02:15.728Z] Reaction handler initialized
+[2026-01-29T19:02:15.728Z] No active session found
+[2026-01-29T19:02:20.734Z] Reaction handler initialized
+[2026-01-29T19:02:20.734Z] No active session found
+[2026-01-29T19:02:25.739Z] Reaction handler initialized
+[2026-01-29T19:02:25.740Z] No active session found
+[2026-01-29T19:02:30.745Z] Reaction handler initialized
+[2026-01-29T19:02:30.745Z] No active session found
+[2026-01-29T19:02:35.750Z] Reaction handler initialized
+[2026-01-29T19:02:35.750Z] No active session found
+[2026-01-29T19:02:40.755Z] Reaction handler initialized
+[2026-01-29T19:02:40.755Z] No active session found
+[2026-01-29T19:02:45.761Z] Reaction handler initialized
+[2026-01-29T19:02:45.761Z] No active session found
+[2026-01-29T19:02:50.767Z] Reaction handler initialized
+[2026-01-29T19:02:50.767Z] No active session found
+[2026-01-29T19:02:55.774Z] Reaction handler initialized
+[2026-01-29T19:02:55.774Z] No active session found
+[2026-01-29T19:03:00.780Z] Reaction handler initialized
+[2026-01-29T19:03:00.780Z] No active session found
+[2026-01-29T19:03:05.785Z] Reaction handler initialized
+[2026-01-29T19:03:05.786Z] No active session found
+[2026-01-29T19:03:10.791Z] Reaction handler initialized
+[2026-01-29T19:03:10.791Z] No active session found
+[2026-01-29T19:03:15.796Z] Reaction handler initialized
+[2026-01-29T19:03:15.796Z] No active session found
+[2026-01-29T19:03:20.801Z] Reaction handler initialized
+[2026-01-29T19:03:20.801Z] No active session found
+[2026-01-29T19:03:25.804Z] Reaction handler initialized
+[2026-01-29T19:03:25.804Z] No active session found
+[2026-01-29T19:03:30.807Z] Reaction handler initialized
+[2026-01-29T19:03:30.808Z] No active session found
+[2026-01-29T19:03:35.813Z] Reaction handler initialized
+[2026-01-29T19:03:35.814Z] No active session found
+[2026-01-29T19:03:40.819Z] Reaction handler initialized
+[2026-01-29T19:03:40.819Z] No active session found
+[2026-01-29T19:03:45.825Z] Reaction handler initialized
+[2026-01-29T19:03:45.825Z] No active session found
+[2026-01-29T19:03:50.830Z] Reaction handler initialized
+[2026-01-29T19:03:50.830Z] No active session found
+[2026-01-29T19:03:55.836Z] Reaction handler initialized
+[2026-01-29T19:03:55.836Z] No active session found
+[2026-01-29T19:04:00.839Z] Reaction handler initialized
+[2026-01-29T19:04:00.839Z] No active session found
+[2026-01-29T19:04:05.841Z] Reaction handler initialized
+[2026-01-29T19:04:05.841Z] No active session found
+[2026-01-29T19:04:10.846Z] Reaction handler initialized
+[2026-01-29T19:04:10.846Z] No active session found
+[2026-01-29T19:04:15.851Z] Reaction handler initialized
+[2026-01-29T19:04:15.852Z] No active session found
+[2026-01-29T19:04:20.857Z] Reaction handler initialized
+[2026-01-29T19:04:20.857Z] No active session found
+[2026-01-29T19:04:25.865Z] Reaction handler initialized
+[2026-01-29T19:04:25.865Z] No active session found
+[2026-01-29T19:04:30.871Z] Reaction handler initialized
+[2026-01-29T19:04:30.872Z] No active session found
+[2026-01-29T19:04:35.877Z] Reaction handler initialized
+[2026-01-29T19:04:35.877Z] No active session found
+[2026-01-29T19:04:40.882Z] Reaction handler initialized
+[2026-01-29T19:04:40.882Z] No active session found
+[2026-01-29T19:04:45.888Z] Reaction handler initialized
+[2026-01-29T19:04:45.888Z] No active session found
+[2026-01-29T19:04:50.894Z] Reaction handler initialized
+[2026-01-29T19:04:50.894Z] No active session found
+[2026-01-29T19:04:55.901Z] Reaction handler initialized
+[2026-01-29T19:04:55.901Z] No active session found
+[2026-01-29T19:05:00.907Z] Reaction handler initialized
+[2026-01-29T19:05:00.907Z] No active session found
+[2026-01-29T19:05:05.913Z] Reaction handler initialized
+[2026-01-29T19:05:05.913Z] No active session found
+[2026-01-29T19:05:10.918Z] Reaction handler initialized
+[2026-01-29T19:05:10.919Z] No active session found
+[2026-01-29T19:05:15.921Z] Reaction handler initialized
+[2026-01-29T19:05:15.922Z] No active session found
+[2026-01-29T19:05:20.927Z] Reaction handler initialized
+[2026-01-29T19:05:20.927Z] No active session found
+[2026-01-29T19:05:25.932Z] Reaction handler initialized
+[2026-01-29T19:05:25.932Z] No active session found
+[2026-01-29T19:05:30.938Z] Reaction handler initialized
+[2026-01-29T19:05:30.938Z] No active session found
+[2026-01-29T19:05:35.940Z] Reaction handler initialized
+[2026-01-29T19:05:35.940Z] No active session found
+[2026-01-29T19:05:40.943Z] Reaction handler initialized
+[2026-01-29T19:05:40.944Z] No active session found
+[2026-01-29T19:05:45.949Z] Reaction handler initialized
+[2026-01-29T19:05:45.949Z] No active session found
+[2026-01-29T19:05:50.955Z] Reaction handler initialized
+[2026-01-29T19:05:50.955Z] No active session found
+[2026-01-29T19:05:55.961Z] Reaction handler initialized
+[2026-01-29T19:05:55.961Z] No active session found
+[2026-01-29T19:06:00.967Z] Reaction handler initialized
+[2026-01-29T19:06:00.967Z] No active session found
+[2026-01-29T19:06:05.972Z] Reaction handler initialized
+[2026-01-29T19:06:05.973Z] No active session found
+[2026-01-29T19:06:10.979Z] Reaction handler initialized
+[2026-01-29T19:06:10.979Z] No active session found
+[2026-01-29T19:06:15.980Z] Reaction handler initialized
+[2026-01-29T19:06:15.980Z] No active session found
+[2026-01-29T19:06:20.986Z] Reaction handler initialized
+[2026-01-29T19:06:20.986Z] No active session found
+[2026-01-29T19:06:25.988Z] Reaction handler initialized
+[2026-01-29T19:06:25.988Z] No active session found
+[2026-01-29T19:06:30.989Z] Reaction handler initialized
+[2026-01-29T19:06:30.990Z] No active session found
+[2026-01-29T19:06:35.995Z] Reaction handler initialized
+[2026-01-29T19:06:35.995Z] No active session found
+[2026-01-29T19:06:40.997Z] Reaction handler initialized
+[2026-01-29T19:06:40.997Z] No active session found
+[2026-01-29T19:06:46.003Z] Reaction handler initialized
+[2026-01-29T19:06:46.003Z] No active session found
+[2026-01-29T19:06:51.009Z] Reaction handler initialized
+[2026-01-29T19:06:51.009Z] No active session found
+[2026-01-29T19:06:56.015Z] Reaction handler initialized
+[2026-01-29T19:06:56.015Z] No active session found
+[2026-01-29T19:07:01.021Z] Reaction handler initialized
+[2026-01-29T19:07:01.021Z] No active session found
+[2026-01-29T19:07:06.027Z] Reaction handler initialized
+[2026-01-29T19:07:06.027Z] No active session found
+[2026-01-29T19:07:11.034Z] Reaction handler initialized
+[2026-01-29T19:07:11.034Z] No active session found
+[2026-01-29T19:07:16.039Z] Reaction handler initialized
+[2026-01-29T19:07:16.040Z] No active session found
+[2026-01-29T19:07:21.046Z] Reaction handler initialized
+[2026-01-29T19:07:21.046Z] No active session found
+[2026-01-29T19:07:26.049Z] Reaction handler initialized
+[2026-01-29T19:07:26.050Z] No active session found
+[2026-01-29T19:07:31.055Z] Reaction handler initialized
+[2026-01-29T19:07:31.055Z] No active session found
+[2026-01-29T19:07:36.061Z] Reaction handler initialized
+[2026-01-29T19:07:36.061Z] No active session found
+[2026-01-29T19:07:41.067Z] Reaction handler initialized
+[2026-01-29T19:07:41.067Z] No active session found
+[2026-01-29T19:07:46.071Z] Reaction handler initialized
+[2026-01-29T19:07:46.072Z] No active session found
+[2026-01-29T19:07:51.077Z] Reaction handler initialized
+[2026-01-29T19:07:51.077Z] No active session found
+[2026-01-29T19:07:56.083Z] Reaction handler initialized
+[2026-01-29T19:07:56.084Z] No active session found
+[2026-01-29T19:08:01.089Z] Reaction handler initialized
+[2026-01-29T19:08:01.089Z] No active session found
+[2026-01-29T19:08:06.094Z] Reaction handler initialized
+[2026-01-29T19:08:06.095Z] No active session found
+[2026-01-29T19:08:11.100Z] Reaction handler initialized
+[2026-01-29T19:08:11.100Z] No active session found
+[2026-01-29T19:08:16.101Z] Reaction handler initialized
+[2026-01-29T19:08:16.101Z] No active session found
+[2026-01-29T19:08:21.107Z] Reaction handler initialized
+[2026-01-29T19:08:21.107Z] No active session found
+[2026-01-29T19:08:26.113Z] Reaction handler initialized
+[2026-01-29T19:08:26.114Z] No active session found
+[2026-01-29T19:08:31.116Z] Reaction handler initialized
+[2026-01-29T19:08:31.116Z] No active session found
+[2026-01-29T19:08:36.121Z] Reaction handler initialized
+[2026-01-29T19:08:36.122Z] No active session found
+[2026-01-29T19:08:41.128Z] Reaction handler initialized
+[2026-01-29T19:08:41.128Z] No active session found
+[2026-01-29T19:08:46.131Z] Reaction handler initialized
+[2026-01-29T19:08:46.131Z] No active session found
+[2026-01-29T19:08:51.137Z] Reaction handler initialized
+[2026-01-29T19:08:51.137Z] No active session found
+[2026-01-29T19:08:56.144Z] Reaction handler initialized
+[2026-01-29T19:08:56.144Z] No active session found
+[2026-01-29T19:09:01.149Z] Reaction handler initialized
+[2026-01-29T19:09:01.149Z] No active session found
+[2026-01-29T19:09:06.155Z] Reaction handler initialized
+[2026-01-29T19:09:06.155Z] No active session found
+[2026-01-29T19:09:11.156Z] Reaction handler initialized
+[2026-01-29T19:09:11.157Z] No active session found
+[2026-01-29T19:09:16.162Z] Reaction handler initialized
+[2026-01-29T19:09:16.162Z] No active session found
+[2026-01-29T19:09:21.168Z] Reaction handler initialized
+[2026-01-29T19:09:21.168Z] No active session found
+[2026-01-29T19:09:26.175Z] Reaction handler initialized
+[2026-01-29T19:09:26.175Z] No active session found
+[2026-01-29T19:09:31.176Z] Reaction handler initialized
+[2026-01-29T19:09:31.176Z] No active session found
+[2026-01-29T19:09:36.176Z] Reaction handler initialized
+[2026-01-29T19:09:36.176Z] No active session found
+[2026-01-29T19:09:41.181Z] Reaction handler initialized
+[2026-01-29T19:09:41.181Z] No active session found
+[2026-01-29T19:09:46.186Z] Reaction handler initialized
+[2026-01-29T19:09:46.187Z] No active session found
+[2026-01-29T19:09:51.192Z] Reaction handler initialized
+[2026-01-29T19:09:51.193Z] No active session found
+[2026-01-29T19:09:56.199Z] Reaction handler initialized
+[2026-01-29T19:09:56.200Z] No active session found
+[2026-01-29T19:10:01.205Z] Reaction handler initialized
+[2026-01-29T19:10:01.205Z] No active session found
+[2026-01-29T19:10:06.206Z] Reaction handler initialized
+[2026-01-29T19:10:06.206Z] No active session found
+[2026-01-29T19:10:11.212Z] Reaction handler initialized
+[2026-01-29T19:10:11.212Z] No active session found
+[2026-01-29T19:10:16.217Z] Reaction handler initialized
+[2026-01-29T19:10:16.217Z] No active session found
+[2026-01-29T19:10:21.223Z] Reaction handler initialized
+[2026-01-29T19:10:21.223Z] No active session found
+[2026-01-29T19:10:26.229Z] Reaction handler initialized
+[2026-01-29T19:10:26.229Z] No active session found
+[2026-01-29T19:10:31.230Z] Reaction handler initialized
+[2026-01-29T19:10:31.230Z] No active session found
+[2026-01-29T19:10:36.232Z] Reaction handler initialized
+[2026-01-29T19:10:36.232Z] No active session found
+[2026-01-29T19:10:41.233Z] Reaction handler initialized
+[2026-01-29T19:10:41.234Z] No active session found
+[2026-01-29T19:10:46.239Z] Reaction handler initialized
+[2026-01-29T19:10:46.240Z] No active session found
+[2026-01-29T19:10:51.245Z] Reaction handler initialized
+[2026-01-29T19:10:51.246Z] No active session found
+[2026-01-29T19:10:56.251Z] Reaction handler initialized
+[2026-01-29T19:10:56.251Z] No active session found
+[2026-01-29T19:11:01.252Z] Reaction handler initialized
+[2026-01-29T19:11:01.252Z] No active session found
+[2026-01-29T19:11:06.258Z] Reaction handler initialized
+[2026-01-29T19:11:06.258Z] No active session found
+[2026-01-29T19:11:11.259Z] Reaction handler initialized
+[2026-01-29T19:11:11.259Z] No active session found
+[2026-01-29T19:11:16.265Z] Reaction handler initialized
+[2026-01-29T19:11:16.265Z] No active session found
+[2026-01-29T19:11:21.269Z] Reaction handler initialized
+[2026-01-29T19:11:21.269Z] No active session found
+[2026-01-29T19:11:26.274Z] Reaction handler initialized
+[2026-01-29T19:11:26.274Z] No active session found
+[2026-01-29T19:11:31.280Z] Reaction handler initialized
+[2026-01-29T19:11:31.280Z] No active session found
+[2026-01-29T19:11:36.286Z] Reaction handler initialized
+[2026-01-29T19:11:36.286Z] No active session found
+[2026-01-29T19:11:41.291Z] Reaction handler initialized
+[2026-01-29T19:11:41.292Z] No active session found
+[2026-01-29T19:11:46.297Z] Reaction handler initialized
+[2026-01-29T19:11:46.297Z] No active session found
+[2026-01-29T19:11:51.303Z] Reaction handler initialized
+[2026-01-29T19:11:51.303Z] No active session found
+[2026-01-29T19:11:56.308Z] Reaction handler initialized
+[2026-01-29T19:11:56.309Z] No active session found
+[2026-01-29T19:12:01.314Z] Reaction handler initialized
+[2026-01-29T19:12:01.314Z] No active session found
+[2026-01-29T19:12:06.320Z] Reaction handler initialized
+[2026-01-29T19:12:06.320Z] No active session found
+[2026-01-29T19:12:11.323Z] Reaction handler initialized
+[2026-01-29T19:12:11.324Z] No active session found
+[2026-01-29T19:12:16.325Z] Reaction handler initialized
+[2026-01-29T19:12:16.325Z] No active session found
+[2026-01-29T19:12:21.331Z] Reaction handler initialized
+[2026-01-29T19:12:21.331Z] No active session found
+[2026-01-29T19:12:26.334Z] Reaction handler initialized
+[2026-01-29T19:12:26.334Z] No active session found
+[2026-01-29T19:12:31.340Z] Reaction handler initialized
+[2026-01-29T19:12:31.340Z] No active session found
+[2026-01-29T19:12:36.343Z] Reaction handler initialized
+[2026-01-29T19:12:36.344Z] No active session found
+[2026-01-29T19:12:41.349Z] Reaction handler initialized
+[2026-01-29T19:12:41.349Z] No active session found
+[2026-01-29T19:12:46.355Z] Reaction handler initialized
+[2026-01-29T19:12:46.355Z] No active session found
+[2026-01-29T19:12:51.361Z] Reaction handler initialized
+[2026-01-29T19:12:51.361Z] No active session found
+[2026-01-29T19:12:56.366Z] Reaction handler initialized
+[2026-01-29T19:12:56.367Z] No active session found
+[2026-01-29T19:13:01.372Z] Reaction handler initialized
+[2026-01-29T19:13:01.373Z] No active session found
+[2026-01-29T19:13:06.378Z] Reaction handler initialized
+[2026-01-29T19:13:06.378Z] No active session found
+[2026-01-29T19:13:11.383Z] Reaction handler initialized
+[2026-01-29T19:13:11.384Z] No active session found
+[2026-01-29T19:13:16.389Z] Reaction handler initialized
+[2026-01-29T19:13:16.390Z] No active session found
+[2026-01-29T19:13:21.395Z] Reaction handler initialized
+[2026-01-29T19:13:21.395Z] No active session found
+[2026-01-29T19:13:26.399Z] Reaction handler initialized
+[2026-01-29T19:13:26.399Z] No active session found
+[2026-01-29T19:13:31.405Z] Reaction handler initialized
+[2026-01-29T19:13:31.405Z] No active session found
+[2026-01-29T19:13:36.411Z] Reaction handler initialized
+[2026-01-29T19:13:36.411Z] No active session found
+[2026-01-29T19:13:41.417Z] Reaction handler initialized
+[2026-01-29T19:13:41.417Z] No active session found
+[2026-01-29T19:13:46.423Z] Reaction handler initialized
+[2026-01-29T19:13:46.423Z] No active session found
+[2026-01-29T19:13:51.429Z] Reaction handler initialized
+[2026-01-29T19:13:51.429Z] No active session found
+[2026-01-29T19:13:56.436Z] Reaction handler initialized
+[2026-01-29T19:13:56.436Z] No active session found
+[2026-01-29T19:14:01.439Z] Reaction handler initialized
+[2026-01-29T19:14:01.439Z] No active session found
+[2026-01-29T19:14:06.444Z] Reaction handler initialized
+[2026-01-29T19:14:06.445Z] No active session found
+[2026-01-29T19:14:11.446Z] Reaction handler initialized
+[2026-01-29T19:14:11.447Z] No active session found
+[2026-01-29T19:14:16.452Z] Reaction handler initialized
+[2026-01-29T19:14:16.453Z] No active session found
+[2026-01-29T19:14:21.459Z] Reaction handler initialized
+[2026-01-29T19:14:21.459Z] No active session found
+[2026-01-29T19:14:26.464Z] Reaction handler initialized
+[2026-01-29T19:14:26.464Z] No active session found
+[2026-01-29T19:14:31.465Z] Reaction handler initialized
+[2026-01-29T19:14:31.466Z] No active session found
+[2026-01-29T19:14:36.471Z] Reaction handler initialized
+[2026-01-29T19:14:36.471Z] No active session found
+[2026-01-29T19:14:41.477Z] Reaction handler initialized
+[2026-01-29T19:14:41.477Z] No active session found
+[2026-01-29T19:14:46.481Z] Reaction handler initialized
+[2026-01-29T19:14:46.481Z] No active session found
+[2026-01-29T19:14:51.486Z] Reaction handler initialized
+[2026-01-29T19:14:51.486Z] No active session found
+[2026-01-29T19:14:56.492Z] Reaction handler initialized
+[2026-01-29T19:14:56.492Z] No active session found
+[2026-01-29T19:15:01.495Z] Reaction handler initialized
+[2026-01-29T19:15:01.495Z] No active session found
+[2026-01-29T19:15:06.501Z] Reaction handler initialized
+[2026-01-29T19:15:06.502Z] No active session found
+[2026-01-29T19:15:11.505Z] Reaction handler initialized
+[2026-01-29T19:15:11.506Z] No active session found
+[2026-01-29T19:15:16.511Z] Reaction handler initialized
+[2026-01-29T19:15:16.511Z] No active session found
+[2026-01-29T19:15:21.516Z] Reaction handler initialized
+[2026-01-29T19:15:21.516Z] No active session found
+[2026-01-29T19:15:26.520Z] Reaction handler initialized
+[2026-01-29T19:15:26.520Z] No active session found
+[2026-01-29T19:15:31.524Z] Reaction handler initialized
+[2026-01-29T19:15:31.524Z] No active session found
+[2026-01-29T19:15:36.529Z] Reaction handler initialized
+[2026-01-29T19:15:36.530Z] No active session found
+[2026-01-29T19:15:41.536Z] Reaction handler initialized
+[2026-01-29T19:15:41.536Z] No active session found
+[2026-01-29T19:15:46.540Z] Reaction handler initialized
+[2026-01-29T19:15:46.540Z] No active session found
+[2026-01-29T19:15:51.545Z] Reaction handler initialized
+[2026-01-29T19:15:51.545Z] No active session found
+[2026-01-29T19:15:56.550Z] Reaction handler initialized
+[2026-01-29T19:15:56.550Z] No active session found
+[2026-01-29T19:16:01.554Z] Reaction handler initialized
+[2026-01-29T19:16:01.554Z] No active session found
+[2026-01-29T19:16:06.557Z] Reaction handler initialized
+[2026-01-29T19:16:06.558Z] No active session found
+[2026-01-29T19:16:11.563Z] Reaction handler initialized
+[2026-01-29T19:16:11.564Z] No active session found
+[2026-01-29T19:16:16.566Z] Reaction handler initialized
+[2026-01-29T19:16:16.566Z] No active session found
+[2026-01-29T19:16:21.572Z] Reaction handler initialized
+[2026-01-29T19:16:21.572Z] No active session found
+[2026-01-29T19:16:26.578Z] Reaction handler initialized
+[2026-01-29T19:16:26.578Z] No active session found
+[2026-01-29T19:16:31.584Z] Reaction handler initialized
+[2026-01-29T19:16:31.584Z] No active session found
+[2026-01-29T19:16:36.588Z] Reaction handler initialized
+[2026-01-29T19:16:36.588Z] No active session found
+[2026-01-29T19:16:41.593Z] Reaction handler initialized
+[2026-01-29T19:16:41.593Z] No active session found
+[2026-01-29T19:16:46.601Z] Reaction handler initialized
+[2026-01-29T19:16:46.601Z] No active session found
+[2026-01-29T19:16:51.606Z] Reaction handler initialized
+[2026-01-29T19:16:51.607Z] No active session found
+[2026-01-29T19:16:56.612Z] Reaction handler initialized
+[2026-01-29T19:16:56.613Z] No active session found
+[2026-01-29T19:17:01.618Z] Reaction handler initialized
+[2026-01-29T19:17:01.619Z] No active session found
+[2026-01-29T19:17:06.624Z] Reaction handler initialized
+[2026-01-29T19:17:06.625Z] No active session found
+[2026-01-29T19:17:11.630Z] Reaction handler initialized
+[2026-01-29T19:17:11.630Z] No active session found
+[2026-01-29T19:17:16.637Z] Reaction handler initialized
+[2026-01-29T19:17:16.638Z] No active session found
+[2026-01-29T19:17:21.643Z] Reaction handler initialized
+[2026-01-29T19:17:21.644Z] No active session found
+[2026-01-29T19:17:26.647Z] Reaction handler initialized
+[2026-01-29T19:17:26.647Z] No active session found
+[2026-01-29T19:17:31.651Z] Reaction handler initialized
+[2026-01-29T19:17:31.651Z] No active session found
+[2026-01-29T19:17:36.657Z] Reaction handler initialized
+[2026-01-29T19:17:36.657Z] No active session found
+[2026-01-29T19:17:41.657Z] Reaction handler initialized
+[2026-01-29T19:17:41.658Z] No active session found
+[2026-01-29T19:17:46.663Z] Reaction handler initialized
+[2026-01-29T19:17:46.663Z] No active session found
+[2026-01-29T19:17:51.665Z] Reaction handler initialized
+[2026-01-29T19:17:51.665Z] No active session found
+[2026-01-29T19:17:56.672Z] Reaction handler initialized
+[2026-01-29T19:17:56.673Z] No active session found
+[2026-01-29T19:18:01.676Z] Reaction handler initialized
+[2026-01-29T19:18:01.676Z] No active session found
+[2026-01-29T19:18:06.677Z] Reaction handler initialized
+[2026-01-29T19:18:06.677Z] No active session found
+[2026-01-29T19:18:11.682Z] Reaction handler initialized
+[2026-01-29T19:18:11.683Z] No active session found
+[2026-01-29T19:18:16.688Z] Reaction handler initialized
+[2026-01-29T19:18:16.688Z] No active session found
+[2026-01-29T19:18:21.694Z] Reaction handler initialized
+[2026-01-29T19:18:21.694Z] No active session found
+[2026-01-29T19:18:26.695Z] Reaction handler initialized
+[2026-01-29T19:18:26.696Z] No active session found
+[2026-01-29T19:18:31.701Z] Reaction handler initialized
+[2026-01-29T19:18:31.701Z] No active session found
+[2026-01-29T19:18:36.705Z] Reaction handler initialized
+[2026-01-29T19:18:36.706Z] No active session found
+[2026-01-29T19:18:41.711Z] Reaction handler initialized
+[2026-01-29T19:18:41.712Z] No active session found
+[2026-01-29T19:18:46.717Z] Reaction handler initialized
+[2026-01-29T19:18:46.717Z] No active session found
+[2026-01-29T19:18:51.723Z] Reaction handler initialized
+[2026-01-29T19:18:51.723Z] No active session found
+[2026-01-29T19:18:56.730Z] Reaction handler initialized
+[2026-01-29T19:18:56.730Z] No active session found
+[2026-01-29T19:19:01.732Z] Reaction handler initialized
+[2026-01-29T19:19:01.732Z] No active session found
+[2026-01-29T19:19:06.738Z] Reaction handler initialized
+[2026-01-29T19:19:06.738Z] No active session found
+[2026-01-29T19:19:11.740Z] Reaction handler initialized
+[2026-01-29T19:19:11.740Z] No active session found
+[2026-01-29T19:19:16.745Z] Reaction handler initialized
+[2026-01-29T19:19:16.745Z] No active session found
+[2026-01-29T19:19:21.750Z] Reaction handler initialized
+[2026-01-29T19:19:21.751Z] No active session found
+[2026-01-29T19:19:26.757Z] Reaction handler initialized
+[2026-01-29T19:19:26.757Z] No active session found
+[2026-01-29T19:19:31.763Z] Reaction handler initialized
+[2026-01-29T19:19:31.763Z] No active session found
+[2026-01-29T19:19:36.769Z] Reaction handler initialized
+[2026-01-29T19:19:36.770Z] No active session found
+[2026-01-29T19:19:41.772Z] Reaction handler initialized
+[2026-01-29T19:19:41.772Z] No active session found
+[2026-01-29T19:19:46.778Z] Reaction handler initialized
+[2026-01-29T19:19:46.778Z] No active session found
+[2026-01-29T19:19:51.782Z] Reaction handler initialized
+[2026-01-29T19:19:51.782Z] No active session found
+[2026-01-29T19:19:56.787Z] Reaction handler initialized
+[2026-01-29T19:19:56.788Z] No active session found
+[2026-01-29T19:20:01.790Z] Reaction handler initialized
+[2026-01-29T19:20:01.790Z] No active session found
+[2026-01-29T19:20:06.796Z] Reaction handler initialized
+[2026-01-29T19:20:06.796Z] No active session found
+[2026-01-29T19:20:11.800Z] Reaction handler initialized
+[2026-01-29T19:20:11.800Z] No active session found
+[2026-01-29T19:20:16.806Z] Reaction handler initialized
+[2026-01-29T19:20:16.806Z] No active session found
+[2026-01-29T19:20:21.809Z] Reaction handler initialized
+[2026-01-29T19:20:21.809Z] No active session found
+[2026-01-29T19:20:26.815Z] Reaction handler initialized
+[2026-01-29T19:20:26.815Z] No active session found
+[2026-01-29T19:20:31.821Z] Reaction handler initialized
+[2026-01-29T19:20:31.821Z] No active session found
+[2026-01-29T19:20:36.826Z] Reaction handler initialized
+[2026-01-29T19:20:36.827Z] No active session found
+[2026-01-29T19:20:41.832Z] Reaction handler initialized
+[2026-01-29T19:20:41.833Z] No active session found
+[2026-01-29T19:20:46.838Z] Reaction handler initialized
+[2026-01-29T19:20:46.839Z] No active session found
+[2026-01-29T19:20:51.841Z] Reaction handler initialized
+[2026-01-29T19:20:51.842Z] No active session found
+[2026-01-29T19:20:56.844Z] Reaction handler initialized
+[2026-01-29T19:20:56.844Z] No active session found
+[2026-01-29T19:21:01.845Z] Reaction handler initialized
+[2026-01-29T19:21:01.845Z] No active session found
+[2026-01-29T19:21:06.848Z] Reaction handler initialized
+[2026-01-29T19:21:06.848Z] No active session found
+[2026-01-29T19:21:11.849Z] Reaction handler initialized
+[2026-01-29T19:21:11.849Z] No active session found
+[2026-01-29T19:21:16.851Z] Reaction handler initialized
+[2026-01-29T19:21:16.851Z] No active session found
+[2026-01-29T19:21:21.852Z] Reaction handler initialized
+[2026-01-29T19:21:21.852Z] No active session found
+[2026-01-29T19:21:26.859Z] Reaction handler initialized
+[2026-01-29T19:21:26.859Z] No active session found
+[2026-01-29T19:21:31.865Z] Reaction handler initialized
+[2026-01-29T19:21:31.865Z] No active session found
+[2026-01-29T19:21:36.866Z] Reaction handler initialized
+[2026-01-29T19:21:36.866Z] No active session found
+[2026-01-29T19:21:41.867Z] Reaction handler initialized
+[2026-01-29T19:21:41.867Z] No active session found
+[2026-01-29T19:21:46.871Z] Reaction handler initialized
+[2026-01-29T19:21:46.872Z] No active session found
+[2026-01-29T19:21:51.877Z] Reaction handler initialized
+[2026-01-29T19:21:51.877Z] No active session found
+[2026-01-29T19:21:56.884Z] Reaction handler initialized
+[2026-01-29T19:21:56.884Z] No active session found
+[2026-01-29T19:22:01.890Z] Reaction handler initialized
+[2026-01-29T19:22:01.890Z] No active session found
+[2026-01-29T19:22:06.892Z] Reaction handler initialized
+[2026-01-29T19:22:06.892Z] No active session found
+[2026-01-29T19:22:11.893Z] Reaction handler initialized
+[2026-01-29T19:22:11.893Z] No active session found
+[2026-01-29T19:22:16.899Z] Reaction handler initialized
+[2026-01-29T19:22:16.899Z] No active session found
+[2026-01-29T19:22:21.904Z] Reaction handler initialized
+[2026-01-29T19:22:21.904Z] No active session found
+[2026-01-29T19:22:26.908Z] Reaction handler initialized
+[2026-01-29T19:22:26.908Z] No active session found
+[2026-01-29T19:22:31.914Z] Reaction handler initialized
+[2026-01-29T19:22:31.914Z] No active session found
+[2026-01-29T19:22:36.916Z] Reaction handler initialized
+[2026-01-29T19:22:36.916Z] No active session found
+[2026-01-29T19:22:41.921Z] Reaction handler initialized
+[2026-01-29T19:22:41.922Z] No active session found
+[2026-01-29T19:22:46.927Z] Reaction handler initialized
+[2026-01-29T19:22:46.927Z] No active session found
+[2026-01-29T19:22:51.933Z] Reaction handler initialized
+[2026-01-29T19:22:51.933Z] No active session found
+[2026-01-29T19:22:56.940Z] Reaction handler initialized
+[2026-01-29T19:22:56.940Z] No active session found
+[2026-01-29T19:23:01.945Z] Reaction handler initialized
+[2026-01-29T19:23:01.945Z] No active session found
+[2026-01-29T19:23:06.950Z] Reaction handler initialized
+[2026-01-29T19:23:06.950Z] No active session found
+[2026-01-29T19:23:11.956Z] Reaction handler initialized
+[2026-01-29T19:23:11.956Z] No active session found
+[2026-01-29T19:23:16.962Z] Reaction handler initialized
+[2026-01-29T19:23:16.962Z] No active session found
+[2026-01-29T19:23:21.968Z] Reaction handler initialized
+[2026-01-29T19:23:21.968Z] No active session found
+[2026-01-29T19:23:26.973Z] Reaction handler initialized
+[2026-01-29T19:23:26.974Z] No active session found
+[2026-01-29T19:23:31.979Z] Reaction handler initialized
+[2026-01-29T19:23:31.979Z] No active session found
+[2026-01-29T19:23:35.936Z] AMSS Monitor stopping...
+[2026-01-29T19:24:01.807Z] AMSS Monitor starting...
+[2026-01-29T19:24:01.820Z] Reaction handler initialized
+[2026-01-29T19:24:01.823Z] No active session found
+[2026-01-29T19:24:01.823Z] AMSS Monitor started successfully
+[2026-01-29T19:24:08.225Z] Reaction handler initialized
+[2026-01-29T19:24:08.226Z] No active session found
+[2026-01-29T19:24:13.229Z] Reaction handler initialized
+[2026-01-29T19:24:13.229Z] No active session found
+[2026-01-29T19:24:18.235Z] Reaction handler initialized
+[2026-01-29T19:24:18.235Z] No active session found
+[2026-01-29T19:24:23.239Z] Reaction handler initialized
+[2026-01-29T19:24:23.239Z] No active session found
+[2026-01-29T19:24:28.243Z] Reaction handler initialized
+[2026-01-29T19:24:28.243Z] No active session found
+[2026-01-29T19:24:33.246Z] Reaction handler initialized
+[2026-01-29T19:24:33.246Z] No active session found
+[2026-01-29T19:24:38.248Z] Reaction handler initialized
+[2026-01-29T19:24:38.248Z] No active session found
+[2026-01-29T19:24:43.254Z] Reaction handler initialized
+[2026-01-29T19:24:43.254Z] No active session found
+[2026-01-29T19:24:48.259Z] Reaction handler initialized
+[2026-01-29T19:24:48.260Z] No active session found
+[2026-01-29T19:24:53.264Z] Reaction handler initialized
+[2026-01-29T19:24:53.265Z] No active session found
+[2026-01-29T19:24:58.271Z] Reaction handler initialized
+[2026-01-29T19:24:58.271Z] No active session found
+[2026-01-29T19:25:03.277Z] Reaction handler initialized
+[2026-01-29T19:25:03.277Z] No active session found
+[2026-01-29T19:25:08.281Z] Reaction handler initialized
+[2026-01-29T19:25:08.282Z] No active session found
+[2026-01-29T19:25:13.287Z] Reaction handler initialized
+[2026-01-29T19:25:13.287Z] No active session found
+[2026-01-29T19:25:18.293Z] Reaction handler initialized
+[2026-01-29T19:25:18.293Z] No active session found
+[2026-01-29T19:25:23.299Z] Reaction handler initialized
+[2026-01-29T19:25:23.299Z] No active session found
+[2026-01-29T19:25:28.305Z] Reaction handler initialized
+[2026-01-29T19:25:28.305Z] No active session found
+[2026-01-29T19:25:33.311Z] Reaction handler initialized
+[2026-01-29T19:25:33.311Z] No active session found
+[2026-01-29T19:25:38.317Z] Reaction handler initialized
+[2026-01-29T19:25:38.317Z] No active session found
+[2026-01-29T19:25:43.322Z] Reaction handler initialized
+[2026-01-29T19:25:43.323Z] No active session found
+[2026-01-29T19:25:48.328Z] Reaction handler initialized
+[2026-01-29T19:25:48.328Z] No active session found
+[2026-01-29T19:25:53.334Z] Reaction handler initialized
+[2026-01-29T19:25:53.334Z] No active session found
+[2026-01-29T19:25:58.338Z] Reaction handler initialized
+[2026-01-29T19:25:58.338Z] No active session found
+[2026-01-29T19:26:03.343Z] Reaction handler initialized
+[2026-01-29T19:26:03.344Z] No active session found
+[2026-01-29T19:26:08.349Z] Reaction handler initialized
+[2026-01-29T19:26:08.349Z] No active session found
+[2026-01-29T19:26:13.355Z] Reaction handler initialized
+[2026-01-29T19:26:13.355Z] No active session found
+[2026-01-29T19:26:18.361Z] Reaction handler initialized
+[2026-01-29T19:26:18.361Z] No active session found
+[2026-01-29T19:26:23.363Z] Reaction handler initialized
+[2026-01-29T19:26:23.363Z] No active session found
+[2026-01-29T19:26:28.369Z] Reaction handler initialized
+[2026-01-29T19:26:28.369Z] No active session found
+[2026-01-29T19:26:33.375Z] Reaction handler initialized
+[2026-01-29T19:26:33.375Z] No active session found
+[2026-01-29T19:26:38.381Z] Reaction handler initialized
+[2026-01-29T19:26:38.381Z] No active session found
+[2026-01-29T19:26:43.386Z] Reaction handler initialized
+[2026-01-29T19:26:43.387Z] No active session found
+[2026-01-29T19:26:48.392Z] Reaction handler initialized
+[2026-01-29T19:26:48.393Z] No active session found
+[2026-01-29T19:26:53.395Z] Reaction handler initialized
+[2026-01-29T19:26:53.395Z] No active session found
+[2026-01-29T19:26:58.401Z] Reaction handler initialized
+[2026-01-29T19:26:58.401Z] No active session found
+[2026-01-29T19:27:03.407Z] Reaction handler initialized
+[2026-01-29T19:27:03.407Z] No active session found
+[2026-01-29T19:27:08.413Z] Reaction handler initialized
+[2026-01-29T19:27:08.413Z] No active session found
+[2026-01-29T19:27:13.419Z] Reaction handler initialized
+[2026-01-29T19:27:13.419Z] No active session found
+[2026-01-29T19:27:18.425Z] Reaction handler initialized
+[2026-01-29T19:27:18.425Z] No active session found
+[2026-01-29T19:27:23.430Z] Reaction handler initialized
+[2026-01-29T19:27:23.430Z] No active session found
+[2026-01-29T19:27:28.435Z] Reaction handler initialized
+[2026-01-29T19:27:28.436Z] No active session found
+[2026-01-29T19:27:33.442Z] Reaction handler initialized
+[2026-01-29T19:27:33.442Z] No active session found
+[2026-01-29T19:27:38.447Z] Reaction handler initialized
+[2026-01-29T19:27:38.448Z] No active session found
+[2026-01-29T19:27:43.454Z] Reaction handler initialized
+[2026-01-29T19:27:43.454Z] No active session found
+[2026-01-29T19:27:48.460Z] Reaction handler initialized
+[2026-01-29T19:27:48.460Z] No active session found
+[2026-01-29T19:27:53.464Z] Reaction handler initialized
+[2026-01-29T19:27:53.464Z] No active session found
+[2026-01-29T19:27:58.470Z] Reaction handler initialized
+[2026-01-29T19:27:58.470Z] No active session found
+[2026-01-29T19:28:03.476Z] Reaction handler initialized
+[2026-01-29T19:28:03.476Z] No active session found
+[2026-01-29T19:28:08.482Z] Reaction handler initialized
+[2026-01-29T19:28:08.482Z] No active session found
+[2026-01-29T19:28:13.486Z] Reaction handler initialized
+[2026-01-29T19:28:13.486Z] No active session found
+[2026-01-29T19:28:18.492Z] Reaction handler initialized
+[2026-01-29T19:28:18.492Z] No active session found
+[2026-01-29T19:28:23.499Z] Reaction handler initialized
+[2026-01-29T19:28:23.499Z] No active session found
+[2026-01-29T19:28:28.505Z] Reaction handler initialized
+[2026-01-29T19:28:28.505Z] No active session found
+[2026-01-29T19:28:33.511Z] Reaction handler initialized
+[2026-01-29T19:28:33.511Z] No active session found
+[2026-01-29T19:28:38.516Z] Reaction handler initialized
+[2026-01-29T19:28:38.517Z] No active session found
+[2026-01-29T19:28:43.522Z] Reaction handler initialized
+[2026-01-29T19:28:43.522Z] No active session found
+[2026-01-29T19:28:48.528Z] Reaction handler initialized
+[2026-01-29T19:28:48.528Z] No active session found
+[2026-01-29T19:28:53.531Z] Reaction handler initialized
+[2026-01-29T19:28:53.532Z] No active session found
+[2026-01-29T19:28:58.533Z] Reaction handler initialized
+[2026-01-29T19:28:58.533Z] No active session found
+[2026-01-29T19:29:03.539Z] Reaction handler initialized
+[2026-01-29T19:29:03.539Z] No active session found
+[2026-01-29T19:29:08.543Z] Reaction handler initialized
+[2026-01-29T19:29:08.544Z] No active session found
+[2026-01-29T19:29:13.549Z] Reaction handler initialized
+[2026-01-29T19:29:13.550Z] No active session found
+[2026-01-29T19:29:18.555Z] Reaction handler initialized
+[2026-01-29T19:29:18.556Z] No active session found
+[2026-01-29T19:29:23.561Z] Reaction handler initialized
+[2026-01-29T19:29:23.561Z] No active session found
+[2026-01-29T19:29:28.567Z] Reaction handler initialized
+[2026-01-29T19:29:28.567Z] No active session found
+[2026-01-29T19:29:33.573Z] Reaction handler initialized
+[2026-01-29T19:29:33.573Z] No active session found
+[2026-01-29T19:29:38.578Z] Reaction handler initialized
+[2026-01-29T19:29:38.579Z] No active session found
+[2026-01-29T19:29:43.584Z] Reaction handler initialized
+[2026-01-29T19:29:43.585Z] No active session found
+[2026-01-29T19:29:48.590Z] Reaction handler initialized
+[2026-01-29T19:29:48.591Z] No active session found
+[2026-01-29T19:29:53.596Z] Reaction handler initialized
+[2026-01-29T19:29:53.597Z] No active session found
+[2026-01-29T19:29:58.602Z] Reaction handler initialized
+[2026-01-29T19:29:58.603Z] No active session found
+[2026-01-29T19:30:03.608Z] Reaction handler initialized
+[2026-01-29T19:30:03.608Z] No active session found
+[2026-01-29T19:30:08.614Z] Reaction handler initialized
+[2026-01-29T19:30:08.614Z] No active session found
+[2026-01-29T19:30:13.619Z] Reaction handler initialized
+[2026-01-29T19:30:13.620Z] No active session found
+[2026-01-29T19:30:18.623Z] Reaction handler initialized
+[2026-01-29T19:30:18.624Z] No active session found
+[2026-01-29T19:30:23.629Z] Reaction handler initialized
+[2026-01-29T19:30:23.629Z] No active session found
+[2026-01-29T19:30:28.630Z] Reaction handler initialized
+[2026-01-29T19:30:28.631Z] No active session found
+[2026-01-29T19:30:33.636Z] Reaction handler initialized
+[2026-01-29T19:30:33.637Z] No active session found
+[2026-01-29T19:30:38.641Z] Reaction handler initialized
+[2026-01-29T19:30:38.641Z] No active session found
+[2026-01-29T19:30:43.646Z] Reaction handler initialized
+[2026-01-29T19:30:43.646Z] No active session found
+[2026-01-29T19:30:48.652Z] Reaction handler initialized
+[2026-01-29T19:30:48.652Z] No active session found
+[2026-01-29T19:30:53.657Z] Reaction handler initialized
+[2026-01-29T19:30:53.658Z] No active session found
+[2026-01-29T19:30:58.663Z] Reaction handler initialized
+[2026-01-29T19:30:58.664Z] No active session found
+[2026-01-29T19:31:03.669Z] Reaction handler initialized
+[2026-01-29T19:31:03.670Z] No active session found
+[2026-01-29T19:31:08.675Z] Reaction handler initialized
+[2026-01-29T19:31:08.676Z] No active session found
+[2026-01-29T19:31:13.679Z] Reaction handler initialized
+[2026-01-29T19:31:13.680Z] No active session found
+[2026-01-29T19:31:18.685Z] Reaction handler initialized
+[2026-01-29T19:31:18.686Z] No active session found
+[2026-01-29T19:31:23.691Z] Reaction handler initialized
+[2026-01-29T19:31:23.691Z] No active session found
+[2026-01-29T19:31:28.694Z] Reaction handler initialized
+[2026-01-29T19:31:28.694Z] No active session found
+[2026-01-29T19:31:33.700Z] Reaction handler initialized
+[2026-01-29T19:31:33.700Z] No active session found
+[2026-01-29T19:31:38.708Z] Reaction handler initialized
+[2026-01-29T19:31:38.708Z] No active session found
+[2026-01-29T19:31:43.713Z] Reaction handler initialized
+[2026-01-29T19:31:43.714Z] No active session found
+[2026-01-29T19:31:48.719Z] Reaction handler initialized
+[2026-01-29T19:31:48.719Z] No active session found
+[2026-01-29T19:31:53.725Z] Reaction handler initialized
+[2026-01-29T19:31:53.725Z] No active session found
+[2026-01-29T19:31:58.727Z] Reaction handler initialized
+[2026-01-29T19:31:58.727Z] No active session found
+[2026-01-29T19:32:03.730Z] Reaction handler initialized
+[2026-01-29T19:32:03.731Z] No active session found
+[2026-01-29T19:32:08.735Z] Reaction handler initialized
+[2026-01-29T19:32:08.736Z] No active session found
+[2026-01-29T19:32:13.742Z] Reaction handler initialized
+[2026-01-29T19:32:13.742Z] No active session found
+[2026-01-29T19:32:18.746Z] Reaction handler initialized
+[2026-01-29T19:32:18.746Z] No active session found
+[2026-01-29T19:32:23.751Z] Reaction handler initialized
+[2026-01-29T19:32:23.752Z] No active session found
+[2026-01-29T19:32:28.756Z] Reaction handler initialized
+[2026-01-29T19:32:28.756Z] No active session found
+[2026-01-29T19:32:33.761Z] Reaction handler initialized
+[2026-01-29T19:32:33.762Z] No active session found
+[2026-01-29T19:32:38.769Z] Reaction handler initialized
+[2026-01-29T19:32:38.769Z] No active session found
+[2026-01-29T19:32:43.774Z] Reaction handler initialized
+[2026-01-29T19:32:43.775Z] No active session found
+[2026-01-29T19:32:48.780Z] Reaction handler initialized
+[2026-01-29T19:32:48.780Z] No active session found
+[2026-01-29T19:32:53.786Z] Reaction handler initialized
+[2026-01-29T19:32:53.786Z] No active session found
+[2026-01-29T19:32:58.791Z] Reaction handler initialized
+[2026-01-29T19:32:58.792Z] No active session found
+[2026-01-29T19:33:03.797Z] Reaction handler initialized
+[2026-01-29T19:33:03.797Z] No active session found
+[2026-01-29T19:33:08.801Z] Reaction handler initialized
+[2026-01-29T19:33:08.801Z] No active session found
+[2026-01-29T19:33:13.806Z] Reaction handler initialized
+[2026-01-29T19:33:13.807Z] No active session found
+[2026-01-29T19:33:18.812Z] Reaction handler initialized
+[2026-01-29T19:33:18.812Z] No active session found
+[2026-01-29T19:33:23.814Z] Reaction handler initialized
+[2026-01-29T19:33:23.814Z] No active session found
+[2026-01-29T19:33:28.820Z] Reaction handler initialized
+[2026-01-29T19:33:28.820Z] No active session found
+[2026-01-29T19:33:33.825Z] Reaction handler initialized
+[2026-01-29T19:33:33.825Z] No active session found
+[2026-01-29T19:33:38.830Z] Reaction handler initialized
+[2026-01-29T19:33:38.830Z] No active session found
+[2026-01-29T19:33:43.835Z] Reaction handler initialized
+[2026-01-29T19:33:43.836Z] No active session found
+[2026-01-29T19:33:48.841Z] Reaction handler initialized
+[2026-01-29T19:33:48.841Z] No active session found
+[2026-01-29T19:33:53.846Z] Reaction handler initialized
+[2026-01-29T19:33:53.846Z] No active session found
+[2026-01-29T19:33:58.852Z] Reaction handler initialized
+[2026-01-29T19:33:58.852Z] No active session found
+[2026-01-29T19:34:03.858Z] Reaction handler initialized
+[2026-01-29T19:34:03.858Z] No active session found
+[2026-01-29T19:34:08.864Z] Reaction handler initialized
+[2026-01-29T19:34:08.864Z] Starting from line 5 (skipping old messages)
+[2026-01-29T19:35:26.347Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 19:35 UTC] Take a go...
+[2026-01-29T19:35:26.347Z] No model change needed: No task detected, no model change needed
+[2026-01-29T19:41:57.386Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +5m 2026-01-29 19:41 UTC] Yes, plea...
+[2026-01-29T19:41:57.387Z] No model change needed: No task detected, no model change needed
+[2026-01-29T19:42:41.227Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +31s 2026-01-29 19:42 UTC] Give it ...
+[2026-01-29T19:42:41.227Z] No model change needed: No task detected, no model change needed
+[2026-01-29T19:45:46.725Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 19:45 UTC] Absolutel...
+[2026-01-29T19:45:46.726Z] No model change needed: No task detected, no model change needed
+[2026-01-29T19:50:05.575Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +2m 2026-01-29 19:50 UTC] We have a...
+[2026-01-29T19:50:05.576Z] No model change needed: No task detected, no model change needed
+[2026-01-29T19:53:24.398Z] Processing user message: System: [2026-01-29 19:52:07 UTC] Signal reaction added: ❤️ by Eric Martin msg 1769716271174 from uu...
+[2026-01-29T19:53:24.398Z] No model change needed: No task detected, no model change needed
+[2026-01-29T19:54:19.770Z] AMSS Monitor stopping...
+[2026-01-29T19:54:20.244Z] AMSS Monitor starting...
+[2026-01-29T19:54:20.246Z] Reaction handler initialized
+[2026-01-29T19:54:20.249Z] Starting from line 95 (skipping old messages)
+[2026-01-29T19:54:20.250Z] AMSS Monitor started successfully
+[2026-01-29T19:55:47.493Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +1m 2026-01-29 19:55 UTC] What is y...
+[2026-01-29T19:55:49.576Z] No model change needed: No task detected, no model change needed
+[2026-01-29T19:56:06.835Z] AMSS Monitor stopping...
+[2026-01-29T19:56:07.312Z] AMSS Monitor starting...
+[2026-01-29T19:56:07.314Z] Reaction handler initialized
+[2026-01-29T19:56:07.319Z] Starting from line 100 (skipping old messages)
+[2026-01-29T19:56:07.320Z] AMSS Monitor started successfully
+[2026-01-29T19:56:54.127Z] Processing user message: [Signal Eric Martin id:uuid:af6476c4-e95a-4bb1-a92b-c349d8f5f3cb +35s 2026-01-29 19:56 UTC] And it w...
+[2026-01-29T19:56:55.919Z] No model change needed: No task detected, no model change needed
+[2026-01-29T20:13:53.840Z] Processing user message: System: [2026-01-29 19:57:36 UTC] Signal reaction added: 🙌 by Eric Martin msg 1769716638986 from uu...
+[2026-01-29T20:13:55.808Z] No model change needed: No task detected, no model change needed

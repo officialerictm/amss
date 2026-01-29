@@ -1,0 +1,62 @@
+{
+  "programming": {
+    "keywords": ["code", "program", "script", "function", "class", "develop", "bug", "debug", "implement", "coding", "api", "database", "algorithm", "compile", "syntax", "refactor", "optimize"],
+    "model": "high",
+    "reasoning": true,
+    "priority": 1
+  },
+  "debugging": {
+    "keywords": ["debug", "bug", "error", "exception", "stack trace", "crash", "not working", "broken", "fix", "troubleshoot"],
+    "model": "high",
+    "reasoning": true,
+    "priority": 1
+  },
+  "creative": {
+    "keywords": ["write", "story", "poem", "creative", "imagine", "fiction", "narrative", "draft", "content", "blog", "article", "essay", "compose"],
+    "model": "medium",
+    "reasoning": false,
+    "priority": 2
+  },
+  "research": {
+    "keywords": ["research", "analyze", "investigate", "study", "examine", "review", "evaluate", "compare", "assess", "explore"],
+    "model": "medium",
+    "reasoning": true,
+    "priority": 2
+  },
+  "simple_qa": {
+    "keywords": ["what is", "how do", "when did", "where can", "who was", "explain", "define", "tell me about", "what does"],
+    "model": "low",
+    "reasoning": false,
+    "priority": 3
+  },
+  "planning": {
+    "keywords": ["plan", "strategy", "organize", "outline", "roadmap", "schedule", "steps", "project", "timeline", "workflow", "architecture", "design"],
+    "model": "high",
+    "reasoning": true,
+    "priority": 1
+  },
+  "math": {
+    "keywords": ["calculate", "solve", "equation", "formula", "math", "mathematics", "compute", "derivative", "integral", "algebra", "proof", "theorem"],
+    "model": "high",
+    "reasoning": true,
+    "priority": 1
+  },
+  "translation": {
+    "keywords": ["translate", "translation", "convert to", "in spanish", "in french", "in german", "in chinese", "in japanese"],
+    "model": "low",
+    "reasoning": false,
+    "priority": 3
+  },
+  "analysis": {
+    "keywords": ["analyze", "analysis", "evaluate", "assessment", "diagnose", "investigate", "examine data", "interpret", "insights"],
+    "model": "medium",
+    "reasoning": true,
+    "priority": 2
+  },
+  "conversation": {
+    "keywords": ["chat", "talk", "discuss", "conversation", "hello", "hi", "how are you"],
+    "model": "low",
+    "reasoning": false,
+    "priority": 3
+  }
+}
